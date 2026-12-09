@@ -9,6 +9,7 @@ export type TrainingItem = {
   href: string;
   intro: string;
   duration: string;
+  audience?: string;
   format: string;
   image?: string;
   imageAlt?: string;
@@ -122,6 +123,7 @@ export default function AllTrainings({
                 title={item.title}
                 intro={item.intro}
                 duration={item.duration}
+                audience={item.audience}
                 tag={item.sectorTitle}
                 image={item.image}
                 imageAlt={item.imageAlt}

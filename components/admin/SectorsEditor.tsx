@@ -154,6 +154,13 @@ function TrainingEditor({
         Affichée sur toute la largeur de l&apos;écran : choisissez une photo en paysage d&apos;au moins
         2 400 px de large pour qu&apos;elle reste nette. Sans photo, celle des cartes est reprise.
       </p>
+      {training.heroImage && (
+        <Field
+          label="Description de la photo du haut (accessibilité)"
+          value={training.heroImageAlt ?? ""}
+          onChange={(v) => set("heroImageAlt", v || undefined)}
+        />
+      )}
 
       <ParagraphsField
         label="Objectifs pédagogiques (un par paragraphe, « Être capable de … »)"
@@ -202,11 +209,35 @@ function TrainingEditor({
         onChange={(v) => set("audience", v)}
       />
       <Field
+        label="Public en quelques mots (affiché sur la carte de la formation)"
+        value={training.audienceShort ?? ""}
+        onChange={(v) => set("audienceShort", v || undefined)}
+      />
+      <Field
         label="Financement"
         rows={5}
         value={training.funding}
         onChange={(v) => set("funding", v)}
       />
+
+      <div>
+        <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-muted">
+          Questions fréquentes de la fiche (lues par Google)
+        </p>
+        <ListEditor
+          items={training.faq ?? []}
+          onChange={(v) => set("faq", v.length > 0 ? v : undefined)}
+          createItem={() => ({ question: "Nouvelle question", answer: "" })}
+          addLabel="Ajouter une question"
+          titleFor={(item, i) => `${i + 1}. ${item.question}`}
+          renderItem={(item, update) => (
+            <div className="grid gap-3">
+              <Field label="Question" value={item.question} onChange={(v) => update({ ...item, question: v })} />
+              <Field label="Réponse" rows={4} value={item.answer} onChange={(v) => update({ ...item, answer: v })} />
+            </div>
+          )}
+        />
+      </div>
     </div>
   );
 }
@@ -373,6 +404,13 @@ export default function SectorsEditor({
                       moins 2 400 px de large pour qu&apos;elle reste nette. Sans photo, celle des cartes est
                       reprise (souvent en portrait, donc floue en grand).
                     </p>
+                    {sector.heroImage && (
+                      <Field
+                        label="Description de la photo du haut (accessibilité)"
+                        value={sector.heroImageAlt ?? ""}
+                        onChange={(v) => updateSector(index, { ...sector, heroImageAlt: v || undefined })}
+                      />
+                    )}
                     <ImagePositionField
                       label="Cadrage de la photo en haut de la page du domaine"
                       hint="Aperçu au format réel du haut de page (large bandeau) : choisissez la partie de la photo à garder visible, surtout en hauteur (haut, centre, bas)."
@@ -439,6 +477,30 @@ export default function SectorsEditor({
                         />
                       </div>
                     )}
+                  />
+                </div>
+
+                <div className="grid gap-3">
+                  <Field
+                    label="Zone d'intervention — titre (facultatif, affiché sous les formations)"
+                    value={sector.localSeo?.title ?? ""}
+                    onChange={(v) =>
+                      updateSector(index, {
+                        ...sector,
+                        localSeo: v || sector.localSeo?.text ? { title: v, text: sector.localSeo?.text ?? "" } : undefined,
+                      })
+                    }
+                  />
+                  <Field
+                    label="Zone d'intervention — texte"
+                    rows={4}
+                    value={sector.localSeo?.text ?? ""}
+                    onChange={(v) =>
+                      updateSector(index, {
+                        ...sector,
+                        localSeo: v || sector.localSeo?.title ? { title: sector.localSeo?.title ?? "", text: v } : undefined,
+                      })
+                    }
                   />
                 </div>
 

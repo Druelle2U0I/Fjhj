@@ -75,6 +75,9 @@ const PAGES: { key: PageKey; title: string; hint?: string; fields: FieldSpec[]; 
       { key: "customTitle", label: "Encadré final — titre" },
       { key: "customText", label: "Encadré final — texte", rows: 2 },
       { key: "customButton", label: "Encadré final — bouton" },
+      { key: "fundingTitle", label: "Bloc « Financement » — titre" },
+      { key: "fundingText", label: "Bloc « Financement » — texte (domaines finançables OPCO)", rows: 3 },
+      { key: "fundingLink", label: "Bloc « Financement » — lien vers la page Financement" },
     ],
   },
   {
@@ -93,6 +96,8 @@ const PAGES: { key: PageKey; title: string; hint?: string; fields: FieldSpec[]; 
       { key: "price", label: "Tarif affiché" },
       { key: "quoteButton", label: "Bouton de devis" },
       { key: "questionText", label: "Phrase au-dessus du téléphone" },
+      { key: "callButton", label: "Bouton d'appel sous le devis (le numéro est ajouté après)" },
+      { key: "faqTitle", label: "Titre des questions fréquentes de la fiche" },
     ],
   },
   {

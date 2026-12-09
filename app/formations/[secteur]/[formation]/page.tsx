@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import CardRail from "@/components/CardRail";
 import PageThemeScope from "@/components/PageThemeScope";
 import Reveal from "@/components/Reveal";
+import SectorFaq from "@/components/SectorFaq";
 import TrainingInfoTabs from "@/components/TrainingInfoTabs";
 import Visual from "@/components/Visual";
 import {
@@ -16,6 +17,7 @@ import {
   telHref,
   trainingInfo,
 } from "@/lib/data";
+import { breadcrumbJsonLd, faqJsonLd, jsonLdScript, visibleFaq } from "@/lib/jsonld";
 import { clip, pageMetadata, trainingTitle } from "@/lib/seo";
 
 // Durée en heures au format ISO 8601 demandé par Google pour une
@@ -97,6 +99,7 @@ export default async function FormationPage(
     description: training.intro,
     provider: {
       "@type": "EducationalOrganization",
+      "@id": `${siteUrl}/#organisation`,
       name: company.name,
       url: siteUrl,
     },
@@ -125,12 +128,21 @@ export default async function FormationPage(
       : {}),
   };
 
+  const path = `/formations/${service.slug}/${training.slug}`;
+  const faq = visibleFaq(training.faq);
+  const jsonLd = jsonLdScript([
+    courseJsonLd,
+    faqJsonLd(faq),
+    breadcrumbJsonLd([
+      { name: "Formations", path: "/formations" },
+      { name: service.title, path: `/formations/${service.slug}` },
+      { name: training.title, path },
+    ]),
+  ]);
+
   return (
     <PageThemeScope overrides={pages.training.theme}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
 
       {/* Hero : grande photo de fond. Remonte sous l'en-tête (sticky,
           semi-transparent) pour que la photo continue jusqu'en haut de
@@ -139,7 +151,7 @@ export default async function FormationPage(
         <div className="hero-photo-fade absolute inset-0">
           <Visual
             src={training.heroImage || training.image || service.heroImage || service.image}
-            alt={training.imageAlt || training.title}
+            alt={training.heroImageAlt || training.imageAlt || training.title}
             sizes="100vw"
             priority
           />
@@ -296,6 +308,14 @@ export default async function FormationPage(
               >
                 {pages.training.quoteButton}
               </Link>
+              {/* Appel direct, juste sous le bouton devis. */}
+              <a
+                href={telHref(company.phone)}
+                className="mt-3 flex w-full items-center justify-center gap-2 rounded-lg border border-border px-6 py-3 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
+              >
+                <PhoneIcon />
+                {pages.training.callButton || "Appeler le"} {company.phone}
+              </a>
 
               <div className="mt-6 border-t border-border pt-5 text-sm text-muted">
                 <p>{pages.training.questionText}</p>
@@ -337,6 +357,22 @@ export default async function FormationPage(
           />
         </Reveal>
       </section>
+
+      {/* Questions fréquentes propres à la formation. */}
+      {faq.length > 0 && (
+        <section className="px-6 pt-14 sm:pt-20">
+          <div className="mx-auto max-w-6xl">
+            <Reveal>
+              <h2 className="font-semibold tracking-tight text-xl sm:text-2xl">
+                {pages.training.faqTitle || "Questions fréquentes"}
+              </h2>
+            </Reveal>
+            <div className="mt-6">
+              <SectorFaq items={faq} />
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Autres formations du domaine : même rangée de cartes que les
           secteurs de l'accueil, terminée par l'encart « formation absente ». */}
@@ -383,5 +419,13 @@ export default async function FormationPage(
         </div>
       </section>
     </PageThemeScope>
+  );
+}
+
+function PhoneIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+    </svg>
   );
 }

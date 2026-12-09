@@ -74,8 +74,8 @@
   "sectors": [
     {
       "title": "Sécurité incendie & évacuation",
-      "seoTitle": "Formation évacuation incendie et EPI en entreprise",
-      "seoDescription": "Exercices d'évacuation et équipiers de première intervention formés sur site par des sapeurs-pompiers, partout en Hauts-de-France.",
+      "seoTitle": "Formation évacuation incendie – Lens, Béthune, Lille | ENMA",
+      "seoDescription": "Formation évacuation incendie, équipier de première intervention (EPI) et exercices d'évacuation dans vos locaux, partout en Hauts-de-France. Devis rapide.",
       "description": "ENMA Formation forme vos équipes à la sécurité incendie et à l'évacuation — équipier de première intervention, guide et serre-file, exercice d'évacuation — en intra ou en inter-entreprise, partout dans les Hauts-de-France. Certifié Qualiopi, notre organisme accompagne les entreprises et les établissements recevant du public dans le respect de leurs obligations réglementaires de prévention incendie et la construction d'une véritable culture de sécurité au sein de leurs équipes. Basés à Wingles, nous intervenons directement dans vos locaux à Lens, Béthune, Arras, Douai, Lille et dans l'ensemble du Nord et du Pas-de-Calais.",
       "summary": "Manipuler un extincteur, guider une évacuation, réagir dans les premières minutes : EPI, guide et serre-file, exercices.",
       "why": {
@@ -130,9 +130,29 @@
           "recycling": "Exercice à renouveler tous les 6 mois",
           "objectives": [
             "Être capable d’organiser un exercice d’évacuation représentatif des conditions réelles d’occupation du site",
-            "Être capable d’appliquer les consignes d’évacuation et de rejoindre le point de rassemblement dans les délais",
-            "Être capable d’observer et d’évaluer le comportement des occupants et des équipiers d’évacuation pendant l’exercice",
-            "Être capable d’analyser les résultats de l’exercice et de formuler des préconisations d’amélioration"
+            "Être capable d’appliquer les consignes d’évacuation et rejoindre le point de rassemblement dans les délais",
+            "Être capable d’observer et évaluer le comportement des occupants et des équipiers d’évacuation pendant l’exercice",
+            "Être capable d’analyser les résultats de l’exercice et formuler des préconisations d’amélioration"
+          ],
+          "audienceShort": "Tous les occupants du site",
+          "heroImageAlt": "Panneau vert de point de rassemblement fixé sur une façade de bâtiment",
+          "faq": [
+            {
+              "question": "À quelle fréquence organiser un exercice d'évacuation ?",
+              "answer": "Au moins tous les six mois. L'article R4227-39 du Code du travail impose des exercices et essais périodiques à cette fréquence dans les établissements où une consigne de sécurité incendie est obligatoire. Les dates des exercices et les observations faites sont consignées dans le registre de sécurité."
+            },
+            {
+              "question": "Combien de temps dure l'exercice ?",
+              "answer": "Comptez une demi-journée (3 h 30) : préparation du scénario, déclenchement de l'alarme et évacuation, puis débriefing avec les participants."
+            },
+            {
+              "question": "Qui participe à l'exercice ?",
+              "answer": "L'ensemble des occupants du site : salariés, encadrement, équipiers d'évacuation et, le cas échéant, public accueilli dans l'établissement. Aucun prérequis n'est nécessaire."
+            },
+            {
+              "question": "Comment se déroule l'exercice ?",
+              "answer": "Nous analysons d'abord votre plan d'évacuation et définissons un scénario. Le jour J, l'alarme est déclenchée, nous observons le comportement des occupants et des équipiers, chronométrons l'évacuation et vérifions le point de rassemblement. L'exercice se termine par un débriefing et un compte-rendu écrit avec des axes d'amélioration, ainsi que la notification au registre de sécurité."
+            }
           ]
         },
         {
@@ -167,10 +187,30 @@
           "heroImage": "/images/3-1790688106638.jpg",
           "objectives": [
             "Être capable d’identifier les causes de départ de feu et les classes de feu présentes dans son environnement de travail",
-            "Être capable de donner l’alarme, d’alerter les secours et de transmettre un message précis",
-            "Être capable de choisir l’extincteur adapté au feu rencontré et de le mettre en œuvre en sécurité",
-            "Être capable de renoncer à l’attaque et d’évacuer lorsque le feu dépasse le stade naissant",
+            "Être capable de donner l’alarme, alerter les secours et transmettre un message précis",
+            "Être capable de choisir l’extincteur adapté au feu rencontré et le mettre en œuvre en sécurité",
+            "Être capable de renoncer à l’attaque et évacuer lorsque le feu dépasse le stade naissant",
             "Être capable d’attaquer un feu naissant en situation réelle simulée"
+          ],
+          "audienceShort": "Tous les salariés",
+          "heroImageAlt": "Flammes d'un feu d'exercice devant une rangée d'extincteurs rouges",
+          "faq": [
+            {
+              "question": "Quelle différence avec la formation d'équipier de première intervention ?",
+              "answer": "Le premier témoin n'a pas vocation à combattre systématiquement le feu : sa mission est de donner l'alerte rapidement, de mettre en sécurité les personnes à proximité et de n'utiliser un extincteur que si la situation le permet sans danger. L'équipier de première intervention, lui, est désigné et formé pour intervenir sur un début d'incendie avec les extincteurs et les robinets d'incendie armés."
+            },
+            {
+              "question": "Combien de temps dure la formation ?",
+              "answer": "Une demi-journée, de 3 à 4 heures. Aucun prérequis n'est nécessaire."
+            },
+            {
+              "question": "Qui doit suivre cette formation ?",
+              "answer": "Elle s'adresse à l'ensemble des salariés de l'entreprise, sans distinction de poste ni de fonction : tout salarié peut un jour se trouver face à un départ de feu."
+            },
+            {
+              "question": "Comment se déroule la formation ?",
+              "answer": "Elle aborde la réaction face à un départ de feu, les consignes de sécurité incendie propres à votre établissement et la présentation des différents types d'extincteurs, avec une utilisation élémentaire en sécurité. Chaque participant reçoit une attestation de fin de formation et une grille de compétences, et la formation est notifiée au registre de sécurité."
+            }
           ]
         },
         {
@@ -195,7 +235,7 @@
             }
           ],
           "description": [
-            "L'évacuation d'un bâtiment en cas d'incendie ou d'alerte ne s'improvise pas : sans organisation claire, la panique et la désorientation des occupants augmentent considérablement les risques de blessure ou d'accident. L'article R4227-39 du Code du travail impose la mise en place de consignes de sécurité et, dans de nombreux établissements, la désignation de guides et serre-files chargés d'encadrer l'évacuation. Cette organisation est également exigée dans les établissements recevant du public (ERP) au titre du règlement de sécurité incendie.",
+            "L'évacuation d'un bâtiment en cas d'incendie ou d'alerte ne s'improvise pas : sans organisation claire, la panique et la désorientation des occupants augmentent considérablement les risques de blessure ou d'accident. Le Code du travail impose une consigne de sécurité incendie qui désigne notamment les personnes chargées de diriger l'évacuation (article R4227-38), ainsi que des exercices au moins tous les six mois (article R4227-39). En pratique, ce rôle est confié à des guides et serre-files chargés d'encadrer l'évacuation. Cette organisation est également exigée dans les établissements recevant du public (ERP) au titre du règlement de sécurité incendie.",
             "À l'issue de la formation, le participant est capable d'assurer les missions de guide-file ou de serre-file : reconnaître le signal d'alarme, diriger les occupants vers les issues de secours, vérifier que les locaux sont évacués, encadrer les personnes en situation de handicap et rendre compte au point de rassemblement. Une attestation individuelle est délivrée à l'issue de la session."
           ],
           "audience": "Cette formation s'adresse à tout salarié désigné pour tenir un rôle de guide ou de serre-file dans le cadre du plan d'évacuation de son établissement. Elle ne nécessite aucun prérequis particulier, si ce n'est une bonne connaissance des locaux et des circulations du site. Le nombre d'équipiers à former dépend de la configuration des locaux, du nombre d'occupants et du nombre d'issues de secours : nous vous conseillons sur le dimensionnement adapté à votre site lors de l'élaboration du devis, afin de garantir une couverture complète même en cas d'absence d'un équipier titulaire.",
@@ -206,9 +246,29 @@
           "objectives": [
             "Être capable de situer le rôle du guide-file et du serre-file dans l’organisation de l’évacuation de l’établissement",
             "Être capable de reconnaître le signal d’alarme, les cheminements, les issues de secours et le point de rassemblement",
-            "Être capable de faire évacuer une zone, de vérifier qu’elle est vide et de rendre compte au responsable d’évacuation",
+            "Être capable de faire évacuer une zone, vérifier qu’elle est vide et rendre compte au responsable d’évacuation",
             "Être capable d’adopter la conduite à tenir face aux situations particulières",
             "Être capable de tenir son rôle lors d’un exercice d’évacuation complet de l’établissement"
+          ],
+          "audienceShort": "Salariés désignés guide-file ou serre-file",
+          "heroImageAlt": "Gros plan sur un pictogramme vert de sortie de secours",
+          "faq": [
+            {
+              "question": "Quel est le rôle du guide-file et du serre-file ?",
+              "answer": "Le guide-file ouvre la marche : il dirige ses collègues vers les issues de secours et le point de rassemblement. Le serre-file ferme la marche : il vérifie que personne ne reste dans les locaux, puis rend compte au responsable de l'évacuation."
+            },
+            {
+              "question": "Combien d'équipiers d'évacuation faut-il prévoir ?",
+              "answer": "Prévoyez au moins un binôme guide-file et serre-file par niveau ou par zone, avec des suppléants pour couvrir les absences. Nous vous aidons à dimensionner cette organisation lors du devis."
+            },
+            {
+              "question": "Combien de temps dure la formation ?",
+              "answer": "Une demi-journée, de 3 à 4 heures. Elle s'adresse à tout salarié désigné pour tenir un rôle de guide ou de serre-file dans son établissement."
+            },
+            {
+              "question": "Comment se déroule la formation ?",
+              "answer": "Elle présente le rôle et les missions de l'équipier d'évacuation, puis les consignes et les cheminements de votre établissement, et se termine par une mise en situation d'évacuation grandeur nature. Une attestation de fin de formation et une grille de compétences sont remises à chaque participant."
+            }
           ]
         },
         {
@@ -234,26 +294,46 @@
             }
           ],
           "description": [
-            "En cas de départ de feu, les premières minutes sont décisives : un incendie non maîtrisé peut doubler de volume toutes les 30 secondes et rendre les locaux impraticables en quelques instants. Le Code du travail (article R4227-28) impose à l'employeur de désigner et de former du personnel capable d'intervenir immédiatement avec les moyens de première intervention (extincteurs, robinets d'incendie armés) avant l'arrivée des secours extérieurs. Cette obligation s'inscrit dans une démarche globale de prévention du risque incendie qui engage la responsabilité civile et pénale du chef d'établissement.",
+            "En cas de départ de feu, les premières minutes sont décisives : un incendie non maîtrisé peut doubler de volume toutes les 30 secondes et rendre les locaux impraticables en quelques instants. Le Code du travail impose à l'employeur de prendre les mesures nécessaires pour que tout commencement d'incendie puisse être rapidement et efficacement combattu (article R4227-28), et la consigne de sécurité incendie désigne le personnel chargé de mettre en œuvre le matériel de première intervention, extincteurs et robinets d'incendie armés (article R4227-38), en attendant l'arrivée des secours extérieurs. Cette obligation s'inscrit dans une démarche globale de prévention du risque incendie qui engage la responsabilité civile et pénale du chef d'établissement.",
             "À l'issue de la formation, l'équipier de première intervention est capable d'identifier les causes et le comportement du feu, de donner l'alerte selon la procédure interne, de choisir et d'utiliser le moyen d'extinction adapté à la nature du feu, et de limiter la propagation en attendant les secours. Une attestation individuelle de formation est remise à chaque participant à l'issue de la session."
           ],
           "audience": "Cette formation s'adresse à tout salarié désigné par l'employeur pour intégrer une équipe de première intervention (EPI) au sein de son établissement, quel que soit le secteur d'activité. Aucun prérequis technique n'est nécessaire : la formation est accessible à tout public apte physiquement à manipuler un extincteur. Il est recommandé de former plusieurs équipiers par site et par poste afin de garantir une présence permanente en cas d'absence ou de rotation d'équipe. Conformément aux préconisations de la commission de sécurité, un recyclage est conseillé tous les 2 ans afin de maintenir les automatismes et d'actualiser les connaissances face à l'évolution des consignes internes.",
           "funding": "Cette formation est éligible à une prise en charge par votre OPCO au titre du plan de développement des compétences, dans la mesure où elle répond à une obligation réglementaire de sécurité incendie. ENMA Formation vous accompagne dans la constitution du dossier de financement : devis détaillé, programme pédagogique et convocation nominative sont fournis pour faciliter votre demande de prise en charge auprès de votre opérateur de compétences. Le financement peut également être mobilisé dans le cadre d'un budget formation interne ou d'une convention multi-sites pour les entreprises disposant de plusieurs établissements.",
           "image": "/images/4-1790688185050.jpg",
-          "imageAlt": "Équipier projetant un extincteur à poudre sur un feu d'exercice",
+          "imageAlt": "Équipier projetant un extincteur sur les flammes d'un feu d'exercice",
           "heroImage": "/images/4-1790688206923.jpg",
           "objectives": [
             "Être capable de situer le rôle de l’équipier de première intervention dans l’organisation de la sécurité incendie de l’établissement",
-            "Être capable de donner l’alarme, d’alerter les secours et d’organiser l’intervention en binôme",
+            "Être capable de donner l’alarme, alerter les secours et organiser l’intervention en binôme",
             "Être capable de mettre en œuvre les extincteurs adaptés au feu rencontré",
             "Être capable de mettre en œuvre un robinet d’incendie armé en binôme",
             "Être capable d’intervenir en binôme sur un début d’incendie en situation simulée"
+          ],
+          "audienceShort": "Salariés désignés équipiers de première intervention",
+          "heroImageAlt": "Équipier de première intervention projetant un extincteur sur un feu d'exercice",
+          "faq": [
+            {
+              "question": "Combien d'équipiers de première intervention former ?",
+              "answer": "Le Code du travail ne fixe pas de nombre précis : il impose à l'employeur de prendre les mesures nécessaires pour que tout commencement d'incendie puisse être rapidement et efficacement combattu (article R4227-28). Raisonnez par zone et par créneau horaire, pour qu'un équipier formé soit toujours présent, y compris pendant les congés et les horaires décalés."
+            },
+            {
+              "question": "Combien de temps dure la formation et combien de participants par session ?",
+              "answer": "Une demi-journée, de 3 à 4 heures, pour 6 à 12 stagiaires par session, en intra-entreprise."
+            },
+            {
+              "question": "Comment se déroule la formation ?",
+              "answer": "Elle aborde la naissance et la propagation du feu, les moyens de première intervention (extincteurs à eau, à poudre et CO2, robinets d'incendie armés), puis des exercices sur feux réels, sur bac à feu ou générateur de flammes."
+            },
+            {
+              "question": "Faut-il renouveler la formation ?",
+              "answer": "Un recyclage est conseillé tous les deux ans. Entre-temps, les exercices prévus par la consigne de sécurité incendie, au moins tous les six mois (article R4227-39 du Code du travail), permettent au personnel de s'entraîner à se servir des moyens de premier secours."
+            }
           ]
         }
       ],
       "opco": true,
       "image": "/images/formation-epi-1794913015332.jpg",
-      "imageAlt": "Panneau vert de point de rassemblement fixé sur une façade",
+      "imageAlt": "Salarié en gilet haute visibilité éteignant un feu d'exercice à l'extincteur",
       "heroImage": "/images/formation-epi-1794913128485.jpg",
       "faq": [
         {
@@ -273,10 +353,23 @@
           "answer": "Tous les salariés doivent au minimum savoir donner l'alerte, reconnaître le signal d'alarme et évacuer. La consigne de sécurité incendie prévoit d'ailleurs des exercices au cours desquels le personnel apprend à se servir des moyens de premier secours (article R4227-39). La manipulation des extincteurs sur feu réel est surtout indispensable pour les équipiers de première intervention, mais de nombreuses entreprises choisissent d'y initier l'ensemble du personnel : quelques heures suffisent avec la formation Premier témoin incendie."
         },
         {
+          "question": "La formation peut-elle se faire dans nos locaux ?",
+          "answer": "Oui. Nos formations incendie et nos exercices d'évacuation se déroulent directement sur votre site, en intra-entreprise : vos équipes s'entraînent avec vos propres issues de secours, vos consignes, vos extincteurs et votre point de rassemblement. Pour la formation Équipier de première intervention, les exercices sur feux réels se font sur bac à feu ou générateur de flammes. Selon la formation, une session inter-entreprises est aussi possible lorsque vous n'avez que quelques salariés à former."
+        },
+        {
+          "question": "La formation est-elle finançable par l'OPCO ?",
+          "answer": "Oui. Nos formations incendie et évacuation sont éligibles à une prise en charge par l'OPCO de votre entreprise, au titre du plan de développement des compétences. ENMA Formation est certifié Qualiopi, condition nécessaire à cette prise en charge, et vous aide à monter le dossier : nous vous fournissons le devis, le programme détaillé et la convention de formation. La demande est à adresser à l'OPCO avant le début de la formation."
+        },
+        {
           "question": "Intervenez-vous dans notre ville ?",
           "answer": "Oui. Basé à Wingles, ENMA Formation organise ses formations incendie et ses exercices d'évacuation directement dans vos locaux à Lens, Béthune, Liévin, Hénin-Beaumont, Arras, Douai, Lille et dans toute la région Hauts-de-France (Nord, Pas-de-Calais, Aisne, Somme et Oise). Former vos équipes sur place, avec vos propres issues, vos extincteurs et votre point de rassemblement, rend l'exercice bien plus concret qu'en salle."
         }
-      ]
+      ],
+      "heroImageAlt": "Salarié en gilet haute visibilité projetant un extincteur sur un feu d'exercice devant un bâtiment industriel",
+      "localSeo": {
+        "title": "Formation incendie et évacuation dans le Nord et le Pas-de-Calais",
+        "text": "Basé à Wingles, ENMA Formation intervient directement dans vos locaux pour former vos équipes à la sécurité incendie et à l'évacuation : à Lens, Béthune, Liévin, Hénin-Beaumont, Arras, Douai, Lille et dans toute la région. Les formations et les exercices se déroulent sur site, avec vos propres issues de secours, vos extincteurs et votre point de rassemblement : vos salariés s'entraînent dans les conditions réelles de leur établissement."
+      }
     },
     {
       "title": "Secours & premiers soins",
@@ -340,11 +433,12 @@
           "imageAlt": "Salarié en gilet haute visibilité portant secours à un collègue allongé au sol",
           "heroImage": "/images/10-1790688296458.jpg",
           "objectives": [
-            "Être capable d’assurer sa propre sécurité, celle de la victime et des témoins, et d’alerter les secours",
-            "Être capable d’arrêter une hémorragie externe par compression directe et de poser un garrot",
+            "Être capable d’assurer sa propre sécurité, celle de la victime et des témoins, et alerter les secours",
+            "Être capable d’arrêter une hémorragie externe par compression directe et poser un garrot",
             "Être capable de mettre une victime inconsciente qui respire en position latérale de sécurité",
-            "Être capable de réaliser une réanimation cardio-pulmonaire et d’utiliser un défibrillateur automatisé externe"
-          ]
+            "Être capable de réaliser une réanimation cardio-pulmonaire et utiliser un défibrillateur automatisé externe"
+          ],
+          "audienceShort": "Tout public"
         },
         {
           "title": "Maintien et actualisation des compétences SST",
@@ -382,10 +476,11 @@
           "objectives": [
             "Être capable de situer son rôle de sauveteur secouriste du travail dans l’organisation des secours et dans la démarche de prévention de son entreprise",
             "Être capable de protéger la victime et les témoins, puis d’examiner la victime pour repérer les signes vitaux",
-            "Être capable d’alerter ou de faire alerter les secours et de transmettre un message d’alerte précis",
+            "Être capable d’alerter ou faire alerter les secours et transmettre un message d’alerte précis",
             "Être capable de secourir la victime de manière appropriée selon la conduite à tenir adaptée à son état"
           ],
-          "recycling": "Tous les 24 mois"
+          "recycling": "Tous les 24 mois",
+          "audienceShort": "Titulaires d'un certificat SST en cours de validité"
         },
         {
           "title": "PSC 1 — Prévention et secours civiques niveau 1",
@@ -426,11 +521,12 @@
           "imageAlt": "Participants s'exerçant au massage cardiaque sur un mannequin lors d'une formation PSC 1",
           "heroImage": "/images/2-1790688505366.jpg",
           "objectives": [
-            "Être capable d’assurer la protection immédiate et d’alerter les secours d’urgence",
+            "Être capable d’assurer la protection immédiate et alerter les secours d’urgence",
             "Être capable de porter secours à une victime qui s’étouffe ou qui présente une hémorragie externe",
             "Être capable de porter secours à une victime inconsciente, qui respire ou qui ne respire pas, en utilisant un défibrillateur automatisé externe",
             "Être capable de porter secours à une victime consciente présentant un malaise, un traumatisme, une plaie ou une brûlure"
-          ]
+          ],
+          "audienceShort": "Tout public"
         },
         {
           "title": "Sauveteur secouriste du travail",
@@ -472,10 +568,11 @@
           "objectives": [
             "Être capable de situer son rôle de sauveteur secouriste du travail dans l’organisation des secours et dans la démarche de prévention de son entreprise",
             "Être capable de protéger la victime et les témoins, puis d’examiner la victime pour repérer les signes vitaux",
-            "Être capable d’alerter ou de faire alerter les secours et de transmettre un message d’alerte précis",
+            "Être capable d’alerter ou faire alerter les secours et transmettre un message d’alerte précis",
             "Être capable de secourir la victime de manière appropriée selon la conduite à tenir adaptée à son état"
           ],
-          "recycling": "MAC SST de 7 h (1 jour) tous les 24 mois"
+          "recycling": "MAC SST de 7 h (1 jour) tous les 24 mois",
+          "audienceShort": "Salariés désignés sauveteurs secouristes"
         }
       ],
       "opco": true,
@@ -568,11 +665,12 @@
           "heroImage": "/images/17-1790690143310.jpg",
           "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans",
           "objectives": [
-            "Être capable d’identifier les risques électriques et d’appliquer les prescriptions de sécurité liées à son niveau d’habilitation",
+            "Être capable d’identifier les risques électriques et appliquer les prescriptions de sécurité liées à son niveau d’habilitation",
             "Être capable d’exécuter, en sécurité, des travaux hors tension sur des installations basse tension sous les ordres d’un chargé de travaux (B1)",
             "Être capable de délimiter et respecter les zones d’environnement et les distances de voisinage de pièces nues sous tension (B1V)",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
-          ]
+          ],
+          "audienceShort": "Électriciens exécutants en basse tension"
         },
         {
           "title": "B2 / B2V — Chargé de travaux électriques basse tension",
@@ -606,12 +704,13 @@
           "imageAlt": "Électricien casqué, de dos, devant un tableau électrique basse tension ouvert",
           "heroImage": "/images/21-1790690211539.jpg",
           "objectives": [
-            "Être capable d’identifier les risques électriques et d’appliquer les prescriptions de sécurité liées à son niveau d’habilitation H0-B2",
+            "Être capable d’identifier les risques électriques et appliquer les prescriptions de sécurité liées à son niveau d’habilitation H0-B2",
             "Être capable de délimiter et respecter les zones d’environnement et les distances de sécurité vis-à-vis des ouvrages électriques",
-            "Être capable, en tant que chargé de travaux B2, d’assurer la préparation, la surveillance et la clôture d’une intervention en basse tension hors tension",
+            "Être capable d’assurer, en tant que chargé de travaux B2, la préparation, la surveillance et la clôture d’une intervention en basse tension hors tension",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
           ],
-          "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans"
+          "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans",
+          "audienceShort": "Électriciens dirigeant des travaux basse tension"
         },
         {
           "title": "BR — Chargé d'intervention générale basse tension",
@@ -647,10 +746,11 @@
           "objectives": [
             "Être capable d’identifier les risques électriques et les mesures de prévention associées à son niveau d’habilitation",
             "Être capable de réaliser, en sécurité, des interventions générales basse tension : dépannage, raccordement, remplacement (BR)",
-            "Être capable de rendre compte de son intervention et de vérifier la conformité de l’installation avant sa remise en service",
+            "Être capable de rendre compte de son intervention et vérifier la conformité de l’installation avant sa remise en service",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
           ],
-          "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans"
+          "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans",
+          "audienceShort": "Électriciens de maintenance intervenant seuls"
         },
         {
           "title": "BC — Chargé de consignation basse tension",
@@ -687,10 +787,11 @@
           "objectives": [
             "Être capable d’identifier les risques électriques et les mesures de prévention associées à son niveau d’habilitation",
             "Être capable de réaliser, en sécurité, une consignation basse tension pour le compte d’autrui (BC)",
-            "Être capable de situer ses responsabilités de chargé de consignation vis-à-vis du chargé de travaux et de transmettre l’attestation de consignation",
+            "Être capable de situer ses responsabilités de chargé de consignation vis-à-vis du chargé de travaux et transmettre l’attestation de consignation",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
           ],
-          "recycling": "7 h (1 jour), recommandé tous les 3 ans"
+          "recycling": "7 h (1 jour), recommandé tous les 3 ans",
+          "audienceShort": "Électriciens réalisant des consignations"
         },
         {
           "title": "BE Mesurage / Essai / Vérification",
@@ -725,11 +826,12 @@
           "heroImage": "/images/20-1790690263612.jpg",
           "recycling": "7 h (1 jour), recommandé tous les 3 ans",
           "objectives": [
-            "Être capable d’identifier les risques électriques et d’appliquer les prescriptions de sécurité liées à son niveau d’habilitation",
+            "Être capable d’identifier les risques électriques et appliquer les prescriptions de sécurité liées à son niveau d’habilitation",
             "Être capable de situer le champ d’application de l’habilitation BE selon l’opération confiée : mesurage, essai ou vérification",
             "Être capable de réaliser, en sécurité, l’opération de mesurage, d’essai ou de vérification qui lui est confiée sur une installation basse tension",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
-          ]
+          ],
+          "audienceShort": "Personnel technique : mesures, essais, vérifications"
         },
         {
           "title": "BP — Habilitation photovoltaïque",
@@ -768,7 +870,8 @@
             "Être capable d’appliquer les prescriptions de sécurité liées à l’habilitation BP et aux spécificités du courant continu",
             "Être capable d’intervenir, en sécurité, sur une installation photovoltaïque en appliquant les procédures adaptées à l’impossibilité d’une mise hors tension complète",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
-          ]
+          ],
+          "audienceShort": "Installateurs et techniciens photovoltaïques"
         },
         {
           "title": "H0 / H0V — Non-électricien à proximité d'ouvrages HT",
@@ -802,11 +905,12 @@
           "imageAlt": "Deux intervenants casqués en gilet de sécurité observant un pylône et des lignes haute tension",
           "heroImage": "/images/habilitation-h0-pylone-paysage-1790689926.jpg",
           "objectives": [
-            "Être capable d’identifier les risques électriques et d’appliquer les prescriptions de sécurité liées à son niveau d’habilitation H0-B2",
+            "Être capable d’identifier les risques électriques et appliquer les prescriptions de sécurité liées à son niveau d’habilitation H0-B2",
             "Être capable de délimiter et respecter les zones d’environnement et les distances de sécurité vis-à-vis des ouvrages électriques",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
           ],
-          "recycling": "7 h (1 jour), recommandé tous les 3 ans"
+          "recycling": "7 h (1 jour), recommandé tous les 3 ans",
+          "audienceShort": "Non-électriciens près d'ouvrages haute tension"
         },
         {
           "title": "H1 / H1V — Exécutant électricien haute tension",
@@ -845,7 +949,8 @@
             "Être capable d’exécuter, en sécurité, des travaux hors tension sur des installations haute tension sous les ordres d’un chargé de travaux (H1)",
             "Être capable de respecter les distances de voisinage renforcé et les équipements de protection propres à la haute tension (H1V)",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
-          ]
+          ],
+          "audienceShort": "Électriciens confirmés, exécutants haute tension"
         },
         {
           "title": "H2 / H2V — Chargé de travaux haute tension",
@@ -885,10 +990,11 @@
           "objectives": [
             "Être capable d’identifier les risques électriques et les mesures de prévention associées à son niveau d’habilitation",
             "Être capable de réaliser, en sécurité, des travaux hors tension et au voisinage d’installations basse tension (B2V) et d’ouvrages haute tension HTA (H2V)",
-            "Être capable d’organiser et de surveiller l’exécution des travaux haute tension confiés à son équipe",
+            "Être capable d’organiser et surveiller l’exécution des travaux haute tension confiés à son équipe",
             "Être capable de réaliser, en sécurité, des essais sur des installations haute tension (H2V Essai)"
           ],
-          "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans"
+          "recycling": "10 h 30 (1,5 jour), recommandé tous les 3 ans",
+          "audienceShort": "Électriciens confirmés dirigeant des travaux HT"
         },
         {
           "title": "HC — Chargé de consignation haute tension",
@@ -924,10 +1030,11 @@
           "objectives": [
             "Être capable d’identifier les risques électriques et les mesures de prévention associées à son niveau d’habilitation",
             "Être capable de réaliser, en sécurité, une consignation pour le compte d’autrui en basse tension (BC) comme en haute tension HTA (HC)",
-            "Être capable de situer ses responsabilités de chargé de consignation haute tension et de communiquer avec le chargé de travaux",
+            "Être capable de situer ses responsabilités de chargé de consignation haute tension et communiquer avec le chargé de travaux",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
           ],
-          "recycling": "7 h (1 jour), recommandé tous les 3 ans"
+          "recycling": "7 h (1 jour), recommandé tous les 3 ans",
+          "audienceShort": "Électriciens confirmés réalisant des consignations HT"
         },
         {
           "title": "HE Manoeuvre / Mesurage / Essai / Vérification",
@@ -967,7 +1074,8 @@
             "Être capable de situer le champ d’application de l’habilitation HE selon l’opération confiée : manœuvre, mesurage, essai ou vérification",
             "Être capable de réaliser, en sécurité, l’opération qui lui est confiée sur une installation haute tension avec les appareils adaptés",
             "Être capable d’appliquer la conduite à tenir en cas d’accident d’origine électrique"
-          ]
+          ],
+          "audienceShort": "Personnel technique d'exploitation et de maintenance HT"
         }
       ],
       "opco": true,
@@ -1061,9 +1169,10 @@
             "Être capable de situer la réglementation anti-endommagement et le rôle de chaque acteur dans la préparation d’un projet de travaux",
             "Être capable d’exploiter les déclarations de projet de travaux et d’intention de commencement de travaux ainsi que leurs récépissés",
             "Être capable d’interpréter le marquage-piquetage, les classes de précision et les plans de réseaux",
-            "Être capable d’appliquer les mesures de prévention, d’arrêter les travaux et de rendre compte en cas de situation à risque"
+            "Être capable d’appliquer les mesures de prévention, arrêter les travaux et rendre compte en cas de situation à risque"
           ],
-          "recycling": "Attestation valable 5 ans"
+          "recycling": "Attestation valable 5 ans",
+          "audienceShort": "Opérateurs, encadrants et concepteurs de travaux"
         },
         {
           "title": "CACES R489, conduite de chariots élévateurs",
@@ -1101,12 +1210,13 @@
           "funding": "La formation CACES R489 est éligible à une prise en charge par votre OPCO au titre du plan de développement des compétences, dans la mesure où elle répond à une obligation réglementaire de sécurité liée à la conduite d'engins. ENMA Formation vous transmet le devis détaillé par catégorie visée, le programme pédagogique et la convention de formation nécessaires à votre demande de financement. Un accompagnement est également proposé pour la mise à jour des autorisations de conduite de l'ensemble de vos conducteurs, notamment lors du renouvellement périodique recommandé tous les 5 ans.",
           "objectives": [
             "Être capable d’identifier les différentes catégories des chariots automoteurs de manutention à conducteur porté, leurs caractéristiques techniques et les acteurs de l’acte de conduire",
-            "Être capable d’appliquer la réglementation, les consignes du site et de maîtriser les risques principaux liés à la conduite",
+            "Être capable d’appliquer la réglementation, les consignes du site et maîtriser les risques principaux liés à la conduite",
             "Être capable de réaliser les vérifications de prise et de fin de poste et l’entretien quotidien",
             "Être capable d’effectuer en sécurité la prise, le transport, le gerbage et le dégerbage de charges ainsi que la circulation en sécurité"
           ],
           "durationDetail": "Préparation au CACES : 14 à 21 h (2 à 3 jours) · Autorisation de conduite : 7 à 14 h (1 à 2 jours)",
-          "recycling": "CACES : 7 à 14 h (1 à 2 jours), tous les 5 ans · Autorisation de conduite : 7 h (1 jour)"
+          "recycling": "CACES : 7 à 14 h (1 à 2 jours), tous les 5 ans · Autorisation de conduite : 7 h (1 jour)",
+          "audienceShort": "Conducteurs de chariots élévateurs"
         },
         {
           "title": "Engins de chantier (R482)",
@@ -1148,12 +1258,13 @@
           "heroImage": "/images/30-1790691171481.jpg",
           "objectives": [
             "Être capable d’identifier les différentes catégories des engins de chantier, leurs caractéristiques techniques et les acteurs de l’acte de conduire",
-            "Être capable d’appliquer la réglementation, les consignes du site et de maîtriser les risques principaux liés à la conduite",
+            "Être capable d’appliquer la réglementation, les consignes du site et maîtriser les risques principaux liés à la conduite",
             "Être capable de réaliser les vérifications de prise et de fin de poste et l’entretien quotidien",
             "Être capable d’effectuer en sécurité les manœuvres de déplacement, de chargement, de terrassement et de mise en sécurité de l’engin"
           ],
           "durationDetail": "Préparation au CACES : 21 à 35 h (3 à 5 jours) · Autorisation de conduite : 14 à 21 h (2 à 3 jours)",
-          "recycling": "CACES : 14 h (2 jours), tous les 10 ans · Autorisation de conduite : 7 h (1 jour)"
+          "recycling": "CACES : 14 h (2 jours), tous les 10 ans · Autorisation de conduite : 7 h (1 jour)",
+          "audienceShort": "Conducteurs d'engins de chantier"
         },
         {
           "title": "Gerbeur à conducteur accompagnant (R485)",
@@ -1195,12 +1306,13 @@
           "heroImage": "/images/33-1790691236312.jpg",
           "objectives": [
             "Être capable d’identifier les différentes catégories des chariots gerbeurs automoteurs à conducteur accompagnant, leurs caractéristiques techniques et les acteurs de l’acte de conduire",
-            "Être capable d’appliquer la réglementation, les consignes du site et de maîtriser les risques principaux liés à la conduite",
+            "Être capable d’appliquer la réglementation, les consignes du site et maîtriser les risques principaux liés à la conduite",
             "Être capable de réaliser les vérifications de prise et de fin de poste et l’entretien quotidien",
             "Être capable d’effectuer en sécurité la prise, le transport, le gerbage et le dégerbage de charges à l’aide du timon, ainsi que la circulation en sécurité"
           ],
           "durationDetail": "Préparation au CACES : 14 h (2 jours) · Autorisation de conduite : 7 h (1 jour)",
-          "recycling": "CACES : 7 h (1 jour), tous les 5 ans · Autorisation de conduite : 3 h 30 (½ journée)"
+          "recycling": "CACES : 7 h (1 jour), tous les 5 ans · Autorisation de conduite : 3 h 30 (½ journée)",
+          "audienceShort": "Utilisateurs de gerbeurs en entrepôt"
         },
         {
           "title": "Grue de chargement (R490)",
@@ -1242,12 +1354,13 @@
           "heroImage": "/images/31-1790691327680.jpg",
           "objectives": [
             "Être capable de choisir la grue de chargement adaptée à l’opération de levage à réaliser, en identifiant ses principaux types et caractéristiques",
-            "Être capable de contrôler l’état de la grue de chargement et de réaliser les vérifications d’usage avant la mise en service",
+            "Être capable de contrôler l’état de la grue de chargement et réaliser les vérifications d’usage avant la mise en service",
             "Être capable de conduire la grue de chargement en respectant les règles de circulation, de stabilisation et de sécurité",
             "Être capable de réaliser une opération de levage et de manutention de charges en sécurité, dans le respect de la réglementation et de la recommandation R490"
           ],
           "durationDetail": "Préparation au CACES : 21 h (3 jours) · Autorisation de conduite : 14 h (2 jours)",
-          "recycling": "CACES : 14 h (2 jours), tous les 5 ans · Autorisation de conduite : 7 h (1 jour)"
+          "recycling": "CACES : 14 h (2 jours), tous les 5 ans · Autorisation de conduite : 7 h (1 jour)",
+          "audienceShort": "Conducteurs de grues de chargement"
         },
         {
           "title": "PEMP — nacelle élévatrice (R486)",
@@ -1289,12 +1402,13 @@
           "heroImage": "/images/34-1790691393478.jpg",
           "objectives": [
             "Être capable d’identifier les différentes catégories des plates-formes élévatrices mobiles de personnes, leurs caractéristiques techniques et les acteurs de l’acte de conduire",
-            "Être capable d’appliquer la réglementation, les consignes du site et de maîtriser les risques principaux liés à la conduite",
+            "Être capable d’appliquer la réglementation, les consignes du site et maîtriser les risques principaux liés à la conduite",
             "Être capable de réaliser les vérifications de prise et de fin de poste et l’entretien quotidien",
             "Être capable d’effectuer en sécurité les manœuvres de translation, de mise en station, d’élévation et de descente de secours"
           ],
           "durationDetail": "Préparation au CACES : 14 à 21 h (2 à 3 jours) · Autorisation de conduite : 7 à 14 h (1 à 2 jours)",
-          "recycling": "CACES : 7 à 14 h (1 à 2 jours), tous les 5 ans · Autorisation de conduite : 7 h (1 jour)"
+          "recycling": "CACES : 7 à 14 h (1 à 2 jours), tous les 5 ans · Autorisation de conduite : 7 h (1 jour)",
+          "audienceShort": "Utilisateurs de nacelles élévatrices"
         },
         {
           "title": "Pont roulant (R484)",
@@ -1332,12 +1446,13 @@
           "heroImage": "/images/32-1790691425910.jpg",
           "objectives": [
             "Être capable d’identifier les différents types de ponts roulants et portiques, leurs caractéristiques techniques et les acteurs de l’acte de conduire",
-            "Être capable d’appliquer les règles de sécurité, les consignes et la réglementation en vigueur, et de maîtriser les risques principaux",
+            "Être capable d’appliquer les règles de sécurité, les consignes et la réglementation en vigueur, et maîtriser les risques principaux",
             "Être capable de réaliser les vérifications d’usage de prise et de fin de poste ainsi que l’entretien quotidien",
             "Être capable d’effectuer en sécurité les opérations de levage, de déplacement des charges et les manœuvres"
           ],
           "durationDetail": "Préparation au CACES : 14 h (2 jours) · Autorisation de conduite : 7 h (1 jour)",
-          "recycling": "CACES : 7 h (1 jour), tous les 5 ans · Autorisation de conduite : 3 h 30 (½ journée)"
+          "recycling": "CACES : 7 h (1 jour), tous les 5 ans · Autorisation de conduite : 3 h 30 (½ journée)",
+          "audienceShort": "Conducteurs de ponts roulants"
         }
       ],
       "opco": true,
@@ -1419,11 +1534,12 @@
           "imagePosition": "right center",
           "heroImage": "/images/11-1790716003664.jpg",
           "objectives": [
-            "Être capable de se situer et d’être acteur de la prévention des risques liés au montage et à l’utilisation des échafaudages",
-            "Être capable de monter et de démonter un échafaudage de pied conformément à la notice du fabricant",
+            "Être capable de se situer et être acteur de la prévention des risques liés au montage et à l’utilisation des échafaudages",
+            "Être capable de monter et démonter un échafaudage de pied conformément à la notice du fabricant",
             "Être capable de réaliser la vérification journalière de l’échafaudage avant chaque prise de poste",
-            "Être capable d’utiliser un échafaudage de pied en sécurité et de repérer les situations dangereuses"
-          ]
+            "Être capable d’utiliser un échafaudage de pied en sécurité et repérer les situations dangereuses"
+          ],
+          "audienceShort": "Monteurs et utilisateurs d'échafaudages de pied"
         },
         {
           "title": "Montage, démontage et utilisation des échafaudages roulants et fixes (R457)",
@@ -1466,10 +1582,11 @@
           "heroImage": "/images/35-1790716077808.jpg",
           "objectives": [
             "Être capable d’identifier les risques liés au travail en hauteur et les mesures de prévention associées",
-            "Être capable de monter et de démonter un échafaudage fixe de pied ou roulant conformément à la notice du fabricant",
+            "Être capable de monter et démonter un échafaudage fixe de pied ou roulant conformément à la notice du fabricant",
             "Être capable de réaliser les vérifications réglementaires avant, pendant et après utilisation",
-            "Être capable d’utiliser un échafaudage en sécurité et de repérer les situations dangereuses"
-          ]
+            "Être capable d’utiliser un échafaudage en sécurité et repérer les situations dangereuses"
+          ],
+          "audienceShort": "Monteurs et utilisateurs d'échafaudages roulants"
         },
         {
           "title": "Travail en hauteur et port du harnais",
@@ -1507,10 +1624,11 @@
           "heroImage": "/images/9-1790716128780.jpg",
           "objectives": [
             "Être capable d’identifier les risques liés au travail en hauteur et la hiérarchie des mesures de prévention",
-            "Être capable de vérifier, d’ajuster et de porter correctement un harnais antichute et ses accessoires",
-            "Être capable de choisir un point d’ancrage adapté et de composer un système d’arrêt de chute en tenant compte du tirant d’air",
-            "Être capable de repérer les situations dangereuses, de signaler un équipement défectueux et de connaître la conduite à tenir après une chute"
-          ]
+            "Être capable de vérifier, ajuster et porter correctement un harnais antichute et ses accessoires",
+            "Être capable de choisir un point d’ancrage adapté et composer un système d’arrêt de chute en tenant compte du tirant d’air",
+            "Être capable de repérer les situations dangereuses, signaler un équipement défectueux et connaître la conduite à tenir après une chute"
+          ],
+          "audienceShort": "Salariés travaillant en hauteur avec harnais"
         },
         {
           "title": "Vérification des échafaudages",
@@ -1549,8 +1667,9 @@
             "Être capable de situer les obligations réglementaires de vérification des échafaudages et le rôle de la personne compétente",
             "Être capable de réaliser la vérification de mise ou de remise en service d’un échafaudage",
             "Être capable de réaliser la vérification journalière et la vérification trimestrielle de l’état de conservation",
-            "Être capable de consigner les constats, de statuer sur la conformité et de rédiger le rapport de vérification"
-          ]
+            "Être capable de consigner les constats, statuer sur la conformité et rédiger le rapport de vérification"
+          ],
+          "audienceShort": "Personnes désignées pour vérifier les échafaudages"
         }
       ],
       "opco": true,
@@ -1645,7 +1764,8 @@
             "Être capable de repérer les situations de son poste de travail susceptibles de générer des TMS",
             "Être capable d’appliquer les principes de sécurité physique et d’économie d’effort lors des manutentions",
             "Être capable de transposer les bonnes pratiques apprises à son propre poste de travail"
-          ]
+          ],
+          "audienceShort": "Salariés exposés aux manutentions et postures"
         },
         {
           "title": "Sécurité des salariés des entreprises extérieures — Niveau 1",
@@ -1687,7 +1807,8 @@
             "Être capable de comprendre l’importance du respect des règles lors de l’intervention sur site industriel",
             "Être capable de réagir en cas de situation dégradée, oser s’arrêter et vérifier en cas de doute",
             "Être capable d’être acteur de la prévention par une attitude interrogative et proactive et une vigilance partagée"
-          ]
+          ],
+          "audienceShort": "Intervenants d'entreprises extérieures"
         },
         {
           "title": "Sécurité des salariés des entreprises extérieures — Niveau 2",
@@ -1730,7 +1851,8 @@
             "Être capable de gérer son équipe et son chantier, y compris en situation dégradée",
             "Être capable d’intégrer les réflexes de prévention, la vigilance partagée et la responsabilité individuelle dans toutes les situations de travail",
             "Être capable de développer son leadership de manager de proximité"
-          ]
+          ],
+          "audienceShort": "Encadrants d'entreprises extérieures"
         },
         {
           "title": "Port et vérification des EPI",
@@ -1775,13 +1897,14 @@
             "Être capable de citer les risques de son poste et les équipements de protection individuelle qui y répondent",
             "Être capable de lire le marquage CE, la notice du fabricant et les indices de performance d’un équipement",
             "Être capable de distinguer les catégories I, II et III et les obligations qui s’y rattachent",
-            "Être capable de contrôler l’état d’un équipement avant usage et d’identifier un équipement à réformer",
-            "Être capable de porter, d’ajuster, de retirer, de nettoyer et de stocker ses équipements de protection individuelle",
-            "Être capable de citer les équipements soumis à vérification générale périodique, d’en respecter la périodicité et de renseigner la fiche de vérification"
+            "Être capable de contrôler l’état d’un équipement avant usage et identifier un équipement à réformer",
+            "Être capable de porter, ajuster, retirer, nettoyer et stocker ses équipements de protection individuelle",
+            "Être capable de citer les équipements soumis à vérification générale périodique, en respecter la périodicité et renseigner la fiche de vérification"
           ],
           "seoTitle": "Formation port et vérification des EPI – Hauts-de-France | ENMA",
           "seoDescription": "Formation d'une journée : choisir, porter, contrôler et assurer la vérification périodique des équipements de protection individuelle. Hauts-de-France.",
-          "heroImage": "/images/epi-port-verification.webp"
+          "heroImage": "/images/epi-port-verification.webp",
+          "audienceShort": "Salariés équipés d'EPI et personnes chargées de leur suivi"
         },
         {
           "title": "Port des EPI et prévention des risques chimiques",
@@ -1824,15 +1947,16 @@
           "imageAlt": "Salarié en combinaison enfilant des gants en nitrile avant de manipuler un produit",
           "objectives": [
             "Être capable d’identifier les dangers d’un produit chimique à partir des pictogrammes et mentions de l’étiquetage CLP",
-            "Être capable de retrouver et d’exploiter les rubriques utiles d’une fiche de données de sécurité",
+            "Être capable de retrouver et exploiter les rubriques utiles d’une fiche de données de sécurité",
             "Être capable de citer les voies de pénétration des produits chimiques et les effets sur la santé",
             "Être capable d’appliquer les mesures de prévention collective et les consignes de stockage et de manipulation du site",
             "Être capable de choisir les équipements de protection individuelle adaptés au produit manipulé et à la tâche",
-            "Être capable de porter, d’ajuster, de retirer et d’entretenir ses équipements de protection individuelle et de réagir en cas de déversement ou de contact accidentel"
+            "Être capable de porter, ajuster, retirer et entretenir ses équipements de protection individuelle et réagir en cas de déversement ou de contact accidentel"
           ],
           "seoTitle": "Formation EPI et risques chimiques – Hauts-de-France | ENMA",
           "seoDescription": "Formation d'une journée : étiquetage CLP, fiches de données de sécurité, choix et port des EPI face aux produits chimiques. Hauts-de-France.",
-          "heroImage": "/images/epi-risques-chimiques.webp"
+          "heroImage": "/images/epi-risques-chimiques.webp",
+          "audienceShort": "Salariés manipulant des produits chimiques"
         },
         {
           "title": "Prévention des risques liés à la manutention et à la manipulation des tondeuses auto-portées",
@@ -1883,7 +2007,8 @@
           ],
           "seoTitle": "Formation tondeuses auto-portées – Hauts-de-France | ENMA",
           "seoDescription": "Formation d'une journée à la conduite en sécurité des tondeuses auto-portées : vérifications, tonte en dévers, vidage du bac. Hauts-de-France.",
-          "heroImage": "/images/tondeuse-auto-portee.webp"
+          "heroImage": "/images/tondeuse-auto-portee.webp",
+          "audienceShort": "Conducteurs de tondeuses auto-portées"
         },
         {
           "title": "Responsable en protection et prévention des risques professionnels",
@@ -1930,12 +2055,13 @@
           "heroImage": "/images/5-copie-2-1790108515161.jpg",
           "objectives": [
             "Être capable de citer les principales obligations réglementaires en santé et sécurité au travail et le rôle des acteurs internes et externes",
-            "Être capable d’expliquer le fonctionnement de la colonne vertébrale, des articulations et des muscles et d’appliquer les principes d’ergonomie",
-            "Être capable d’analyser une situation de travail et d’identifier les composantes qui génèrent les risques en s’appuyant sur la nomenclature de l’INRS",
-            "Être capable d’évaluer méthodiquement les risques, y compris psychosociaux, et d’analyser un accident",
-            "Être capable de mettre à jour le DUERP et de construire le PAPRIPACT",
+            "Être capable d’expliquer le fonctionnement de la colonne vertébrale, des articulations et des muscles et appliquer les principes d’ergonomie",
+            "Être capable d’analyser une situation de travail et identifier les composantes qui génèrent les risques en s’appuyant sur la nomenclature de l’INRS",
+            "Être capable d’évaluer méthodiquement les risques, y compris psychosociaux, et analyser un accident",
+            "Être capable de mettre à jour le DUERP et construire le PAPRIPACT",
             "Être capable de préparer un plan de prévention et un protocole de sécurité avec une entreprise extérieure"
-          ]
+          ],
+          "audienceShort": "Salariés en charge de la santé et de la sécurité, managers"
         },
         {
           "title": "Formation sur risque ciblé",
@@ -1987,7 +2113,8 @@
             "Être capable d’expliquer les mécanismes qui conduisent aux dommages",
             "Être capable de proposer des contremesures coconstruites et hiérarchisées",
             "Être capable d’articuler les mesures retenues avec le DUERP"
-          ]
+          ],
+          "audienceShort": "Salariés en charge de la prévention, managers, cadres"
         },
         {
           "title": "Gestion du risque chimique",
@@ -2034,12 +2161,13 @@
           "heroImage": "/images/9-1790074290755.jpg",
           "objectives": [
             "Être capable de citer les principes des règlements REACH et CLP et les obligations de l’employeur",
-            "Être capable de lire une étiquette CLP et d’exploiter une fiche de données de sécurité",
+            "Être capable de lire une étiquette CLP et exploiter une fiche de données de sécurité",
             "Être capable de distinguer les différentes natures de risque chimique : toxique, CMR, corrosif, inflammable, explosif, environnemental",
             "Être capable d’expliquer les voies de pénétration et les mécanismes conduisant aux dommages",
             "Être capable de réaliser l’inventaire des produits et une évaluation du risque chimique sur Seirich",
-            "Être capable de proposer des mesures de prévention hiérarchisées et de les suivre dans un plan d’actions"
-          ]
+            "Être capable de proposer des mesures de prévention hiérarchisées et les suivre dans un plan d’actions"
+          ],
+          "audienceShort": "Salariés en charge de la prévention, managers de proximité"
         },
         {
           "title": "Référent en matière de lutte contre le harcèlement sexuel et les agissements sexistes",
@@ -2088,10 +2216,11 @@
             "Être capable d’expliquer les enjeux, le contexte et le cadre d’intervention du référent",
             "Être capable de citer les définitions légales et les sanctions prévues par le Code du travail et le Code pénal",
             "Être capable de qualifier une situation : agissement sexiste, harcèlement sexuel, agression sexuelle",
-            "Être capable de mener un entretien d’accueil et d’orienter une victime ou un témoin",
-            "Être capable de contribuer à une enquête interne et d’accompagner la victime, l’auteur présumé et l’employeur",
+            "Être capable de mener un entretien d’accueil et orienter une victime ou un témoin",
+            "Être capable de contribuer à une enquête interne et accompagner la victime, l’auteur présumé et l’employeur",
             "Être capable de proposer des actions de lutte et de prévention adaptées à l’entreprise"
-          ]
+          ],
+          "audienceShort": "Référents CSE et employeur, managers"
         },
         {
           "title": "Prévenir et agir contre les risques psychosociaux",
@@ -2142,9 +2271,10 @@
             "Être capable de citer le cadre réglementaire et les acteurs de la prévention",
             "Être capable de reconnaître les premiers signaux individuels et collectifs",
             "Être capable d’évaluer les facteurs de risques psychosociaux d’une situation de travail",
-            "Être capable de contribuer à une démarche de prévention et de l’intégrer au DUERP"
+            "Être capable de contribuer à une démarche de prévention et l’intégrer au DUERP"
           ],
-          "durationDetail": "1 jour (7 h) ou 2 jours (14 h), au choix de l'entreprise. Même programme ; le format 2 jours approfondit chaque module (photolangage, jeux de rôle d'entretien avec un salarié en difficulté, méthodes d'évaluation par indicateurs, entretiens et questionnaires, conduite complète de la démarche avec comité de pilotage)."
+          "durationDetail": "1 jour (7 h) ou 2 jours (14 h), au choix de l'entreprise. Même programme ; le format 2 jours approfondit chaque module (photolangage, jeux de rôle d'entretien avec un salarié en difficulté, méthodes d'évaluation par indicateurs, entretiens et questionnaires, conduite complète de la démarche avec comité de pilotage).",
+          "audienceShort": "Salariés en charge de la prévention, managers, dirigeants"
         },
         {
           "title": "ATEX, sensibilisation au risque et à la prévention",
@@ -2193,10 +2323,11 @@
             "Être capable de citer les bases réglementaires applicables aux atmosphères explosives",
             "Être capable d’expliquer le phénomène de combustion, le triangle et l’hexagone de l’explosion",
             "Être capable de décrire les conditions d’apparition d’une ATEX gaz, vapeurs ou poussières",
-            "Être capable de lire le zonage et la signalisation ATEX et d’identifier les sources d’inflammation",
+            "Être capable de lire le zonage et la signalisation ATEX et identifier les sources d’inflammation",
             "Être capable de choisir le matériel et les EPI adaptés à une zone à partir de leur marquage",
             "Être capable d’appliquer les règles de sécurité lors des travaux de maintenance et des interventions d’entreprises extérieures"
-          ]
+          ],
+          "audienceShort": "Salariés et managers exposés au risque ATEX"
         }
       ],
       "opco": true,
@@ -2281,11 +2412,12 @@
           "image": "/images/4-copie-2-1790075618735.jpg",
           "imageAlt": "Discussion tendue entre collègues autour d'une table de réunion",
           "objectives": [
-            "Être capable de distinguer incivilité, agressivité et violence et d’en identifier les mécanismes",
-            "Être capable de repérer les signaux d’alerte et d’évaluer le niveau de tension d’une situation",
-            "Être capable d’accueillir la demande et de désamorcer une incivilité par la communication verbale et non verbale",
-            "Être capable de poser un cadre, de se protéger et d’appliquer la procédure d’alerte et de signalement"
-          ]
+            "Être capable de distinguer incivilité, agressivité et violence et en identifier les mécanismes",
+            "Être capable de repérer les signaux d’alerte et évaluer le niveau de tension d’une situation",
+            "Être capable d’accueillir la demande et désamorcer une incivilité par la communication verbale et non verbale",
+            "Être capable de poser un cadre, se protéger et appliquer la procédure d’alerte et de signalement"
+          ],
+          "audienceShort": "Salariés en contact avec du public"
         },
         {
           "title": "Gestion des conflits",
@@ -2323,11 +2455,12 @@
           "heroImage": "/images/37-1790717340298.jpg",
           "objectives": [
             "Être capable d'identifier les mécanismes et les facteurs de risque de l'agressivité et des situations conflictuelles au travail",
-            "Être capable de repérer les signaux d'alerte et d'évaluer une situation tendue avant son escalade",
+            "Être capable de repérer les signaux d'alerte et évaluer une situation tendue avant son escalade",
             "Être capable de mobiliser des techniques de communication verbale et non verbale pour désamorcer une situation d'agressivité",
-            "Être capable d'adopter une posture professionnelle sécurisante et de gérer ses émotions face à une situation conflictuelle",
+            "Être capable d'adopter une posture professionnelle sécurisante et gérer ses émotions face à une situation conflictuelle",
             "Être capable d'appliquer les procédures d'alerte, de protection et de prise en charge après un incident"
-          ]
+          ],
+          "audienceShort": "Salariés en relation avec du public ou une équipe"
         },
         {
           "title": "Les bases de la sécurité au quotidien",
@@ -2370,11 +2503,12 @@
           "objectives": [
             "Être capable d'intégrer la prise en compte de la sécurité dans son fonctionnement managérial quotidien",
             "Être capable d'identifier les principales obligations et responsabilités du manager en matière de sécurité",
-            "Être capable d'identifier et de prévenir les risques professionnels au sein de son équipe",
+            "Être capable d'identifier et prévenir les risques professionnels au sein de son équipe",
             "Être capable de déterminer dans quels cas et comment utiliser un plan de prévention",
             "Être capable d'appliquer la procédure du permis feu",
             "Être capable d'assurer son rôle de manager dans la prévention et la diffusion d'une culture sécurité auprès de son équipe"
-          ]
+          ],
+          "audienceShort": "Managers et encadrants de proximité"
         },
         {
           "title": "Gestion du stress",
@@ -2411,11 +2545,12 @@
           "imageAlt": "Silhouette d'une salariée, la tête dans les mains devant son ordinateur",
           "heroImage": "/images/14-1790717478538.jpg",
           "objectives": [
-            "Être capable d’identifier les mécanismes du stress et de distinguer stress aigu et stress chronique",
+            "Être capable d’identifier les mécanismes du stress et distinguer stress aigu et stress chronique",
             "Être capable de repérer ses propres signaux d’alerte physiques, émotionnels et comportementaux",
             "Être capable de mobiliser des techniques de régulation immédiate et de récupération",
-            "Être capable d’agir sur les facteurs organisationnels et relationnels et de construire son plan d’action personnel"
-          ]
+            "Être capable d’agir sur les facteurs organisationnels et relationnels et construire son plan d’action personnel"
+          ],
+          "audienceShort": "Tout salarié exposé au stress"
         },
         {
           "title": "Premiers secours en santé mentale (PSSM)",
@@ -2455,8 +2590,9 @@
             "Être capable de repérer les signes d’un trouble psychique ou d’une souffrance psychique au travail",
             "Être capable d’appliquer le plan d’action en cinq étapes auprès d’une personne en difficulté",
             "Être capable d’intervenir face à une situation de crise",
-            "Être capable d’orienter vers les professionnels et les ressources adaptées et de préserver sa propre santé"
-          ]
+            "Être capable d’orienter vers les professionnels et les ressources adaptées et préserver sa propre santé"
+          ],
+          "audienceShort": "Tout salarié"
         },
         {
           "title": "Prévention de l'absentéisme",
@@ -2493,11 +2629,12 @@
           "imageAlt": "Rangées de chaises vides dans une salle de réunion",
           "heroImage": "/images/36-1790717557392.jpg",
           "objectives": [
-            "Être capable de définir l’absentéisme, de le mesurer et d’en suivre les indicateurs",
+            "Être capable de définir l’absentéisme, le mesurer et en suivre les indicateurs",
             "Être capable d’analyser les causes de l’absentéisme, individuelles, organisationnelles et managériales",
             "Être capable de conduire les entretiens de retour et de maintien dans l’emploi",
-            "Être capable de construire, de piloter et d’évaluer un plan d’action de prévention de l’absentéisme"
-          ]
+            "Être capable de construire, piloter et évaluer un plan d’action de prévention de l’absentéisme"
+          ],
+          "audienceShort": "Managers, encadrants et responsables RH"
         },
         {
           "title": "Auditeur interne qualité ISO 9001",
@@ -2542,13 +2679,14 @@
             "Être capable de situer les exigences de la norme ISO 9001 et ses évolutions dans l’édition 2026",
             "Être capable d’appliquer les principes et le vocabulaire de l’audit définis par la norme ISO 19011",
             "Être capable de préparer un audit interne : programme d’audit, plan d’audit et liste de vérification",
-            "Être capable de conduire un audit interne et de recueillir des preuves objectives",
-            "Être capable de formuler des constats d’écart factuels et de les classer",
-            "Être capable de rédiger un rapport d’audit et d’assurer le suivi des actions correctives"
+            "Être capable de conduire un audit interne et recueillir des preuves objectives",
+            "Être capable de formuler des constats d’écart factuels et les classer",
+            "Être capable de rédiger un rapport d’audit et assurer le suivi des actions correctives"
           ],
           "seoTitle": "Formation auditeur interne ISO 9001 – Hauts-de-France | ENMA",
           "seoDescription": "Formation de deux jours pour préparer, conduire et restituer un audit interne qualité selon l'ISO 9001 et l'ISO 19011. Hauts-de-France.",
-          "heroImage": "/images/auditeur-iso-9001.webp"
+          "heroImage": "/images/auditeur-iso-9001.webp",
+          "audienceShort": "Responsables qualité, pilotes de processus, managers"
         },
         {
           "title": "Gestion des crises et continuité d'activité",
@@ -2595,12 +2733,13 @@
           "heroImage": "/images/2-1790110393319.jpg",
           "objectives": [
             "Être capable d’identifier les dangers qui menacent l’activité de l’entreprise",
-            "Être capable d’évaluer et de prioriser les mesures préventives et réactionnelles",
+            "Être capable d’évaluer et prioriser les mesures préventives et réactionnelles",
             "Être capable d’élaborer un plan de gestion de crise et un plan de continuité d’activité",
-            "Être capable de mettre en œuvre et d’animer une cellule de crise",
+            "Être capable de mettre en œuvre et animer une cellule de crise",
             "Être capable de communiquer avec les acteurs internes et externes en situation de crise",
-            "Être capable d’organiser le retour progressif au fonctionnement standard et de pérenniser les enseignements"
-          ]
+            "Être capable d’organiser le retour progressif au fonctionnement standard et pérenniser les enseignements"
+          ],
+          "audienceShort": "Risk managers et comités de direction"
         },
         {
           "title": "Audits normes ISO 9001, 14001, 45001, 50001",
@@ -2646,13 +2785,14 @@
           "imageAlt": "Technicien en casque consultant des plans",
           "heroImage": "/images/3-1790110354277.jpg",
           "objectives": [
-            "Être capable de lire les exigences des quatre normes et d’utiliser une grille de lecture commune fondée sur la structure harmonisée",
+            "Être capable de lire les exigences des quatre normes et utiliser une grille de lecture commune fondée sur la structure harmonisée",
             "Être capable d’expliquer la place de l’audit dans un système de management et les principes de l’audit",
             "Être capable de construire un programme, un plan et un questionnaire d’audit",
             "Être capable de conduire les réunions d’ouverture et de clôture et les entretiens d’audit",
-            "Être capable de recueillir des preuves, de formuler des constats et de rédiger un rapport d’audit",
-            "Être capable d’assurer le suivi des actions correctives et d’en évaluer l’efficacité"
-          ]
+            "Être capable de recueillir des preuves, formuler des constats et rédiger un rapport d’audit",
+            "Être capable d’assurer le suivi des actions correctives et en évaluer l’efficacité"
+          ],
+          "audienceShort": "Salariés et managers réalisant des audits"
         },
         {
           "title": "Méthodes de résolution de problèmes",
@@ -2700,11 +2840,12 @@
           "objectives": [
             "Être capable d’expliquer les enjeux de la résolution de problèmes et la différence entre correction et action corrective",
             "Être capable de décrire un problème de façon factuelle à l’aide du QQOQCP",
-            "Être capable de rechercher et de hiérarchiser les causes avec le diagramme d’Ishikawa, les 5 pourquoi et le Pareto",
+            "Être capable de rechercher et hiérarchiser les causes avec le diagramme d’Ishikawa, les 5 pourquoi et le Pareto",
             "Être capable de conduire les étapes clés d’une méthode de résolution : PDCA, 8D ou DMAIC",
-            "Être capable de choisir des solutions, de les mettre en œuvre et d’en vérifier l’efficacité",
-            "Être capable de standardiser les solutions et de les intégrer dans les pratiques métier"
-          ]
+            "Être capable de choisir des solutions, les mettre en œuvre et en vérifier l’efficacité",
+            "Être capable de standardiser les solutions et les intégrer dans les pratiques métier"
+          ],
+          "audienceShort": "Salariés et managers"
         },
         {
           "title": "Système de management de l'énergie (ISO 50001)",
@@ -2753,10 +2894,11 @@
             "Être capable d’expliquer les enjeux liés aux usages énergétiques pour l’entreprise, ainsi que les obligations issues de la loi DDADUE",
             "Être capable de définir un système de management, l’approche processus, l’approche par les risques et le cycle PDCA",
             "Être capable de décrire les composantes essentielles du système",
-            "Être capable de lire les exigences de la norme ISO 50001 et d’utiliser une grille de lecture",
-            "Être capable de réaliser une revue énergétique, d’identifier les usages énergétiques significatifs et de définir des indicateurs de performance énergétique",
-            "Être capable de décrire les étapes de la démarche de certification et d’élaborer un plan de mise en œuvre"
-          ]
+            "Être capable de lire les exigences de la norme ISO 50001 et utiliser une grille de lecture",
+            "Être capable de réaliser une revue énergétique, identifier les usages énergétiques significatifs et définir des indicateurs de performance énergétique",
+            "Être capable de décrire les étapes de la démarche de certification et élaborer un plan de mise en œuvre"
+          ],
+          "audienceShort": "Responsables de la certification, managers, dirigeants"
         },
         {
           "title": "Système de management de la qualité (ISO 9001)",
@@ -2805,10 +2947,11 @@
             "Être capable d’expliquer les enjeux liés à la qualité pour l’entreprise",
             "Être capable de définir un système de management, l’approche processus, l’approche par les risques et le cycle PDCA",
             "Être capable de décrire les composantes essentielles du système",
-            "Être capable de lire les exigences de la norme ISO 9001 et d’utiliser une grille de lecture",
+            "Être capable de lire les exigences de la norme ISO 9001 et utiliser une grille de lecture",
             "Être capable d’identifier les exigences relatives au client, à la maîtrise des processus opérationnels et au traitement des non-conformités",
-            "Être capable de décrire les étapes de la démarche de certification et d’élaborer un plan de mise en œuvre"
-          ]
+            "Être capable de décrire les étapes de la démarche de certification et élaborer un plan de mise en œuvre"
+          ],
+          "audienceShort": "Responsables de la certification, managers, dirigeants"
         },
         {
           "title": "Système de management de la sécurité (ISO 45001)",
@@ -2857,10 +3000,11 @@
             "Être capable d’expliquer les enjeux liés à la sécurité pour l’entreprise",
             "Être capable de définir un système de management, l’approche processus, l’approche par les risques et le cycle PDCA",
             "Être capable de décrire les composantes essentielles du système",
-            "Être capable de lire les exigences de la norme ISO 45001 et d’utiliser une grille de lecture",
+            "Être capable de lire les exigences de la norme ISO 45001 et utiliser une grille de lecture",
             "Être capable d’identifier les exigences relatives à la participation des travailleurs, à l’identification des dangers et à l’évaluation des risques",
-            "Être capable de décrire les étapes de la démarche de certification et d’élaborer un plan de mise en œuvre"
-          ]
+            "Être capable de décrire les étapes de la démarche de certification et élaborer un plan de mise en œuvre"
+          ],
+          "audienceShort": "Responsables de la certification, managers, dirigeants"
         },
         {
           "title": "Système de management de l'environnement (ISO 14001)",
@@ -2909,10 +3053,11 @@
             "Être capable d’expliquer les enjeux environnementaux pour l’entreprise",
             "Être capable de définir un système de management, l’approche processus, l’approche par les risques et le cycle PDCA",
             "Être capable de décrire les composantes essentielles du système",
-            "Être capable de lire les exigences de la norme ISO 14001 et d’utiliser une grille de lecture",
+            "Être capable de lire les exigences de la norme ISO 14001 et utiliser une grille de lecture",
             "Être capable d’identifier les aspects environnementaux significatifs, les obligations de conformité et les situations d’urgence",
-            "Être capable de décrire les étapes de la démarche de certification et d’élaborer un plan de mise en œuvre"
-          ]
+            "Être capable de décrire les étapes de la démarche de certification et élaborer un plan de mise en œuvre"
+          ],
+          "audienceShort": "Responsables de la certification, managers, dirigeants"
         }
       ],
       "opco": true,
@@ -3004,15 +3149,16 @@
           "imageAlt": "Formateur s'adressant à un groupe de participants en salle",
           "objectives": [
             "Être capable de situer le cadre du mandat, la composition et les règles de fonctionnement du comité social et économique",
-            "Être capable de distinguer les attributions consultatives récurrentes et ponctuelles et d’en respecter les délais",
+            "Être capable de distinguer les attributions consultatives récurrentes et ponctuelles et en respecter les délais",
             "Être capable de mobiliser les expertises et les droits d’alerte du comité",
-            "Être capable de lire un bilan et un compte de résultat et d’en expliquer les grandes masses",
-            "Être capable de calculer et d’interpréter les soldes intermédiaires de gestion et les principaux indicateurs d’activité",
+            "Être capable de lire un bilan et un compte de résultat et en expliquer les grandes masses",
+            "Être capable de calculer et interpréter les soldes intermédiaires de gestion et les principaux indicateurs d’activité",
             "Être capable d’identifier les formes juridiques, les opérations de restructuration et les procédures de traitement des difficultés des entreprises"
           ],
           "seoTitle": "Formation économique des élus du CSE – Hauts-de-France | ENMA",
           "seoDescription": "Formation économique de 5 jours pour les membres titulaires du CSE : comptes, indicateurs, consultations, droits d'alerte. Hauts-de-France.",
-          "heroImage": "/images/formation-economique-cse.webp"
+          "heroImage": "/images/formation-economique-cse.webp",
+          "audienceShort": "Membres titulaires du CSE élus pour la première fois"
         },
         {
           "title": "Santé, sécurité et conditions de travail — premier mandat",
@@ -3056,14 +3202,15 @@
           "objectives": [
             "Être capable de situer les obligations de l’employeur et les attributions du comité en matière de santé, de sécurité et de conditions de travail",
             "Être capable d’identifier les acteurs internes et externes de la prévention et leur rôle respectif",
-            "Être capable de distinguer danger, risque et exposition et de mesurer un risque professionnel",
-            "Être capable d’exploiter et de contribuer au document unique d’évaluation des risques",
-            "Être capable d’analyser une situation de travail et de conduire une analyse d’accident par la méthode de l’arbre des causes",
-            "Être capable de conduire une inspection, une enquête et d’exercer les droits d’alerte et de retrait"
+            "Être capable de distinguer danger, risque et exposition et mesurer un risque professionnel",
+            "Être capable d’exploiter et contribuer au document unique d’évaluation des risques",
+            "Être capable d’analyser une situation de travail et conduire une analyse d’accident par la méthode de l’arbre des causes",
+            "Être capable de conduire une inspection, une enquête et exercer les droits d’alerte et de retrait"
           ],
           "seoTitle": "Formation SSCT du CSE, premier mandat – Hauts-de-France | ENMA",
           "seoDescription": "Formation santé, sécurité et conditions de travail de 5 jours pour les élus du CSE au premier mandat. À la charge de l'employeur.",
-          "heroImage": "/images/ssct-premier-mandat.webp"
+          "heroImage": "/images/ssct-premier-mandat.webp",
+          "audienceShort": "Élus du CSE au premier mandat"
         },
         {
           "title": "Santé, sécurité et conditions de travail — renouvellement de mandat",
@@ -3107,14 +3254,15 @@
           "objectives": [
             "Être capable d’actualiser ses repères réglementaires en matière de santé, de sécurité et de conditions de travail",
             "Être capable d’exploiter les statistiques d’accidents et d’absentéisme de l’établissement",
-            "Être capable de réexaminer et de faire mettre à jour le document unique d’évaluation des risques",
+            "Être capable de réexaminer et faire mettre à jour le document unique d’évaluation des risques",
             "Être capable d’approfondir la prévention des risques psychosociaux, des troubles musculo-squelettiques et du risque chimique",
-            "Être capable de conduire une inspection et une enquête et d’en assurer le suivi",
-            "Être capable de contribuer au programme annuel de prévention et de formuler un avis motivé"
+            "Être capable de conduire une inspection et une enquête et en assurer le suivi",
+            "Être capable de contribuer au programme annuel de prévention et formuler un avis motivé"
           ],
           "seoTitle": "Formation SSCT du CSE, renouvellement – Hauts-de-France | ENMA",
           "seoDescription": "Formation santé, sécurité et conditions de travail de 3 jours pour les élus du CSE au renouvellement du mandat. À la charge de l'employeur.",
-          "heroImage": "/images/ssct-renouvellement.webp"
+          "heroImage": "/images/ssct-renouvellement.webp",
+          "audienceShort": "Élus du CSE au renouvellement du mandat"
         }
       ],
       "opco": false,
@@ -3209,12 +3357,12 @@
           "image": "",
           "imageAlt": "",
           "objectives": [
-            "Être capable de citer les maladies à prévention vaccinale et de situer une personne dans le calendrier vaccinal",
-            "Être capable d’identifier les personnes éligibles et de repérer les contre-indications et précautions d’emploi",
-            "Être capable de rédiger une prescription vaccinale conforme et d’en assurer la traçabilité",
-            "Être capable de préparer le vaccin et de choisir la voie et le site d’injection adaptés",
+            "Être capable de citer les maladies à prévention vaccinale et situer une personne dans le calendrier vaccinal",
+            "Être capable d’identifier les personnes éligibles et repérer les contre-indications et précautions d’emploi",
+            "Être capable de rédiger une prescription vaccinale conforme et en assurer la traçabilité",
+            "Être capable de préparer le vaccin et choisir la voie et le site d’injection adaptés",
             "Être capable de réaliser le geste vaccinal en respectant les règles d’asepsie et d’élimination des déchets",
-            "Être capable de reconnaître une réaction anaphylactique et d’appliquer la conduite à tenir"
+            "Être capable de reconnaître une réaction anaphylactique et appliquer la conduite à tenir"
           ],
           "draft": true
         }
@@ -3275,11 +3423,12 @@
           "imageAlt": "Technicien casqué travaillant sur un ordinateur portable devant des panneaux photovoltaïques",
           "heroImage": "/images/6-1790717614982.jpg",
           "objectives": [
-            "Être capable d’analyser un site et d’en évaluer le gisement solaire et les contraintes",
+            "Être capable d’analyser un site et en évaluer le gisement solaire et les contraintes",
             "Être capable de dimensionner le champ photovoltaïque, les onduleurs et les protections",
             "Être capable d’appliquer les normes et prescriptions techniques applicables",
-            "Être capable de produire un dossier d’étude complet et de le présenter au client"
-          ]
+            "Être capable de produire un dossier d’étude complet et le présenter au client"
+          ],
+          "audienceShort": "Chargés d'études et de projets photovoltaïques"
         },
         {
           "title": "Chiffrage et dimensionnement",
@@ -3321,10 +3470,11 @@
           "heroImage": "/images/7-1790717629998.jpg",
           "objectives": [
             "Être capable de dimensionner une installation photovoltaïque à partir des besoins et des contraintes du site",
-            "Être capable d’établir le métré et de quantifier les fournitures et la main-d’œuvre",
+            "Être capable d’établir le métré et quantifier les fournitures et la main-d’œuvre",
             "Être capable de construire un prix de vente intégrant déboursés, frais et marge",
-            "Être capable de produire un devis clair et de justifier le chiffrage auprès du client"
-          ]
+            "Être capable de produire un devis clair et justifier le chiffrage auprès du client"
+          ],
+          "audienceShort": "Chargés d'affaires et techniciens photovoltaïques"
         },
         {
           "title": "Contrôle par électroluminescence",
@@ -3366,10 +3516,11 @@
           "heroImage": "/images/10-1790717697312.jpg",
           "objectives": [
             "Être capable d’expliquer le principe de l’électroluminescence et son intérêt pour le diagnostic",
-            "Être capable de préparer et de mettre en œuvre en sécurité un contrôle par électroluminescence",
+            "Être capable de préparer et mettre en œuvre en sécurité un contrôle par électroluminescence",
             "Être capable d’identifier les défauts révélés par les images",
-            "Être capable de rédiger un rapport de contrôle et de formuler des préconisations"
-          ]
+            "Être capable de rédiger un rapport de contrôle et formuler des préconisations"
+          ],
+          "audienceShort": "Techniciens et installateurs photovoltaïques"
         }
       ],
       "opco": true,
@@ -3730,7 +3881,10 @@
       "catalogueButton": "Voir le catalogue",
       "customBadge": "Sans engagement",
       "customButton": "Nous contacter",
-      "theme": {}
+      "theme": {},
+      "fundingTitle": "Financement",
+      "fundingText": "Ces formations sont éligibles à une prise en charge par l'OPCO de votre entreprise, au titre du plan de développement des compétences. ENMA Formation, organisme certifié Qualiopi, vous aide à monter le dossier : devis, programme détaillé et convention de formation vous sont fournis pour votre demande.",
+      "fundingLink": "Tout savoir sur le financement"
     },
     "training": {
       "programmeTitle": "Programme de la formation",
@@ -3743,7 +3897,9 @@
       "quoteButton": "Demander un devis",
       "questionText": "Une question sur cette formation ?",
       "theme": {},
-      "objectivesTitle": "Objectifs pédagogiques"
+      "objectivesTitle": "Objectifs pédagogiques",
+      "callButton": "Appeler le",
+      "faqTitle": "Questions fréquentes"
     },
     "centre": {
       "eyebrow": "Le centre",

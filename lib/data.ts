@@ -38,13 +38,20 @@ export type Training = {
   imageAlt?: string;
   // Photo en paysage pour le haut de la fiche (sinon : `image`).
   heroImage?: string;
+  // Texte alternatif de la photo du haut de la fiche (sinon : imageAlt).
+  heroImageAlt?: string;
   // Partie de la photo à garder visible dans les cartes (portrait) :
   // utile quand la photo d'origine est au format paysage. Voir
   // components/admin/ui.tsx (ImagePositionField).
   imagePosition?: string;
   description: string[];
   audience: string;
+  // Public en quelques mots, affiché sur la carte de la formation.
+  audienceShort?: string;
   funding: string;
+  // Questions fréquentes propres à la fiche (réponses dans la page,
+  // donc lues par Google, + balisage FAQPage).
+  faq?: FaqItem[];
   // Étiquette courte affichée près du titre (ex. "Basse tension"),
   // utile quand un secteur regroupe plusieurs niveaux/variantes.
   category?: string;
@@ -72,7 +79,12 @@ export type Sector = {
   heroImagePosition?: string;
   // Photo en paysage pour le haut de la page du domaine (sinon : `image`).
   heroImage?: string;
+  // Texte alternatif de la photo du haut (sinon : imageAlt).
+  heroImageAlt?: string;
   trainings: Training[];
+  // Paragraphe « zone d'intervention » (titre H2 + texte) affiché sous le
+  // catalogue du domaine.
+  localSeo?: { title: string; text: string };
   // Contenu optionnel, affiché en complément du catalogue.
   popularPaths?: string[];
   unlistedNote?: string;
@@ -429,6 +441,10 @@ export type Pages = {
     // Encart final : pastille penchée au-dessus et bouton.
     customBadge?: string;
     customButton?: string;
+    // Bloc « Financement » affiché sur chaque page de domaine.
+    fundingTitle?: string;
+    fundingText?: string;
+    fundingLink?: string;
     theme?: PageColorOverride;
   };
   training: {
@@ -442,6 +458,9 @@ export type Pages = {
     price: string;
     quoteButton: string;
     questionText: string;
+    // Bouton d'appel sous « Demander un devis » (le numéro est ajouté).
+    callButton?: string;
+    faqTitle?: string;
     theme?: PageColorOverride;
   };
   centre: {

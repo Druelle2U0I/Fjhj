@@ -11,6 +11,7 @@ export default function TrainingCard({
   title,
   intro,
   duration,
+  audience,
   tag,
   image,
   imageAlt,
@@ -25,6 +26,8 @@ export default function TrainingCard({
   title: string;
   intro?: string;
   duration?: string;
+  // Public concerné, en quelques mots.
+  audience?: string;
   tag?: string;
   image?: string;
   imageAlt?: string;
@@ -61,6 +64,12 @@ export default function TrainingCard({
       <div className="pointer-events-none relative mt-auto p-5 translate-y-[4.25rem] transition-transform duration-500 ease-out group-data-[hover]:translate-y-0 group-focus-within:translate-y-0">
         {intro && <p className="line-clamp-2 whitespace-pre-line text-sm text-white/85">{intro}</p>}
         {duration && <p className="mt-2 text-sm font-semibold text-white">{duration}</p>}
+        {audience && (
+          <p className="mt-1 text-xs text-white/80">
+            <span className="sr-only">Public : </span>
+            {audience}
+          </p>
+        )}
         <Link
           href={quoteHref}
           className="quote-pill pointer-events-none relative z-[2] mt-4 flex w-full items-center justify-center rounded-full px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] opacity-0 transition-opacity duration-500 group-data-[hover]:pointer-events-auto group-data-[hover]:opacity-100 group-data-[hover]:backdrop-blur-md group-focus-within:pointer-events-auto group-focus-within:opacity-100 group-focus-within:backdrop-blur-md"
