@@ -166,36 +166,40 @@ export default async function SecteurPage(
                 />
               </Reveal>
             ))}
+            {/* Financement : carte du même style que l'encart « formation
+                absente », en fin de grille (domaines finançables OPCO). */}
+            {service.opco && pages.sector.fundingText && (
+              <Reveal delay={(count % 3) * 0.05}>
+                <div className="on-surface relative flex aspect-[4/5] h-full flex-col items-center justify-center rounded-2xl bg-surface p-6 text-center sm:p-8">
+                  {pages.sector.fundingBadge && (
+                    <span className="mb-5 inline-flex -rotate-3 items-center rounded-full bg-[var(--badge-bg,var(--accent))] px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-[var(--badge-fg,var(--accent-foreground))] shadow-lg">
+                      {pages.sector.fundingBadge}
+                    </span>
+                  )}
+                  <h3 className="font-heading text-lg uppercase leading-tight">
+                    {pages.sector.fundingTitle || "Financement"}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted">{pages.sector.fundingText}</p>
+                  <Link
+                    href="/financement"
+                    className="mt-6 inline-flex rounded-lg bg-highlight px-5 py-2.5 text-sm font-semibold text-highlight-foreground transition-transform hover:scale-105"
+                  >
+                    {pages.sector.fundingLink || "En savoir plus"}
+                  </Link>
+                </div>
+              </Reveal>
+            )}
           </div>
 
         </div>
       </section>
 
-      {/* Zone d'intervention (H2 + paragraphe) et financement : deux
-          colonnes sous le catalogue. */}
-      {(service.localSeo?.title || (service.opco && pages.sector.fundingText)) && (
+      {/* Zone d'intervention (H2 + paragraphe), si renseignée. */}
+      {service.localSeo?.title && (
         <section className="px-6 pb-14 sm:pb-16">
-          <Reveal className="mx-auto grid max-w-6xl gap-10 border-t border-border pt-10 sm:pt-12 lg:grid-cols-2 lg:gap-16">
-            {service.localSeo?.title && (
-              <div>
-                <h2 className="font-semibold tracking-tight text-xl sm:text-2xl">{service.localSeo.title}</h2>
-                <p className="mt-4 whitespace-pre-line text-muted">{service.localSeo.text}</p>
-              </div>
-            )}
-            {service.opco && pages.sector.fundingText && (
-              <div>
-                <h2 className="font-semibold tracking-tight text-xl sm:text-2xl">
-                  {pages.sector.fundingTitle || "Financement"}
-                </h2>
-                <p className="mt-4 whitespace-pre-line text-muted">{pages.sector.fundingText}</p>
-                <Link
-                  href="/financement"
-                  className="mt-4 inline-block text-sm font-semibold underline underline-offset-4 transition-colors hover:text-accent"
-                >
-                  {pages.sector.fundingLink || "Tout savoir sur le financement"}
-                </Link>
-              </div>
-            )}
+          <Reveal className="mx-auto max-w-6xl border-t border-border pt-10 sm:pt-12">
+            <h2 className="font-semibold tracking-tight text-xl sm:text-2xl">{service.localSeo.title}</h2>
+            <p className="mt-4 max-w-3xl whitespace-pre-line text-muted">{service.localSeo.text}</p>
           </Reveal>
         </section>
       )}

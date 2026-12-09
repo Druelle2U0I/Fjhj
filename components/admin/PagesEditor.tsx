@@ -75,9 +75,10 @@ const PAGES: { key: PageKey; title: string; hint?: string; fields: FieldSpec[]; 
       { key: "customTitle", label: "Encadré final — titre" },
       { key: "customText", label: "Encadré final — texte", rows: 2 },
       { key: "customButton", label: "Encadré final — bouton" },
-      { key: "fundingTitle", label: "Bloc « Financement » — titre" },
-      { key: "fundingText", label: "Bloc « Financement » — texte (domaines finançables OPCO)", rows: 3 },
-      { key: "fundingLink", label: "Bloc « Financement » — lien vers la page Financement" },
+      { key: "fundingBadge", label: "Carte « Financement » — pastille penchée" },
+      { key: "fundingTitle", label: "Carte « Financement » — titre" },
+      { key: "fundingText", label: "Carte « Financement » — texte (domaines finançables OPCO)", rows: 3 },
+      { key: "fundingLink", label: "Carte « Financement » — bouton vers la page Financement" },
     ],
   },
   {
