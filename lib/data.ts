@@ -442,6 +442,7 @@ export type Pages = {
     customBadge?: string;
     customButton?: string;
     // Bloc « Financement » affiché sur chaque page de domaine.
+    fundingBadge?: string;
     fundingTitle?: string;
     fundingText?: string;
     fundingLink?: string;

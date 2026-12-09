@@ -361,15 +361,11 @@
           "answer": "Oui. Nos formations incendie et évacuation sont éligibles à une prise en charge par l'OPCO de votre entreprise, au titre du plan de développement des compétences. ENMA Formation est certifié Qualiopi, condition nécessaire à cette prise en charge, et vous aide à monter le dossier : nous vous fournissons le devis, le programme détaillé et la convention de formation. La demande est à adresser à l'OPCO avant le début de la formation."
         },
         {
-          "question": "Intervenez-vous dans notre ville ?",
-          "answer": "Oui. Basé à Wingles, ENMA Formation organise ses formations incendie et ses exercices d'évacuation directement dans vos locaux à Lens, Béthune, Liévin, Hénin-Beaumont, Arras, Douai, Lille et dans toute la région Hauts-de-France (Nord, Pas-de-Calais, Aisne, Somme et Oise). Former vos équipes sur place, avec vos propres issues, vos extincteurs et votre point de rassemblement, rend l'exercice bien plus concret qu'en salle."
+          "question": "Proposez-vous la formation incendie et évacuation dans notre ville ?",
+          "answer": "Oui. Basé à Wingles, ENMA Formation organise ses formations incendie et ses exercices d'évacuation directement dans vos locaux, dans le Nord et le Pas-de-Calais : à Lens, Béthune, Liévin, Hénin-Beaumont, Arras, Douai, Lille et dans toute la région Hauts-de-France (Nord, Pas-de-Calais, Aisne, Somme et Oise). Vos salariés s'entraînent sur site, avec vos propres issues de secours, vos extincteurs et votre point de rassemblement : c'est bien plus concret qu'en salle."
         }
       ],
-      "heroImageAlt": "Salarié en gilet haute visibilité projetant un extincteur sur un feu d'exercice devant un bâtiment industriel",
-      "localSeo": {
-        "title": "Formation incendie et évacuation dans le Nord et le Pas-de-Calais",
-        "text": "Basé à Wingles, ENMA Formation intervient directement dans vos locaux pour former vos équipes à la sécurité incendie et à l'évacuation : à Lens, Béthune, Liévin, Hénin-Beaumont, Arras, Douai, Lille et dans toute la région. Les formations et les exercices se déroulent sur site, avec vos propres issues de secours, vos extincteurs et votre point de rassemblement : vos salariés s'entraînent dans les conditions réelles de leur établissement."
-      }
+      "heroImageAlt": "Salarié en gilet haute visibilité projetant un extincteur sur un feu d'exercice devant un bâtiment industriel"
     },
     {
       "title": "Secours & premiers soins",
@@ -3883,8 +3879,9 @@
       "customButton": "Nous contacter",
       "theme": {},
       "fundingTitle": "Financement",
-      "fundingText": "Ces formations sont éligibles à une prise en charge par l'OPCO de votre entreprise, au titre du plan de développement des compétences. ENMA Formation, organisme certifié Qualiopi, vous aide à monter le dossier : devis, programme détaillé et convention de formation vous sont fournis pour votre demande.",
-      "fundingLink": "Tout savoir sur le financement"
+      "fundingText": "Ces formations sont éligibles à une prise en charge par l'OPCO de votre entreprise. Organisme certifié Qualiopi, ENMA Formation vous aide à monter le dossier : devis, programme et convention fournis.",
+      "fundingLink": "En savoir plus",
+      "fundingBadge": "Finançable OPCO"
     },
     "training": {
       "programmeTitle": "Programme de la formation",
