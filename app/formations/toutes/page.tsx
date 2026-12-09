@@ -20,6 +20,7 @@ export default function AllTrainingsPage() {
       href: `/formations/${service.slug}/${training.slug}`,
       intro: training.intro,
       duration: training.duration,
+      audience: training.audienceShort,
       format: training.format,
       image: training.image ?? service.image,
       imageAlt: training.imageAlt,

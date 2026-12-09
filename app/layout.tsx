@@ -84,19 +84,6 @@ export const metadata: Metadata = {
     template: "%s | ENMA Formation",
   },
   description: siteDescription,
-  keywords: [
-    "organisme de formation Hauts-de-France",
-    "formation Qualiopi",
-    "SST secourisme",
-    "CACES",
-    "habilitation électrique NF C 18-510",
-    "travail en hauteur",
-    "financement OPCO",
-    "formation sécurité incendie",
-    "Wingles",
-    "Lens",
-    "Pas-de-Calais",
-  ],
   authors: [{ name: "ENMA Formation" }],
   alternates: {
     canonical: siteUrl,
@@ -133,9 +120,12 @@ const websiteJsonLd = {
   url: `${siteUrl}/`,
 };
 
+// Organisme de formation ET entreprise locale : Google peut ainsi
+// rattacher le site à l'adresse de Wingles et à sa zone d'intervention.
 const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "EducationalOrganization",
+  "@type": ["EducationalOrganization", "LocalBusiness"],
+  "@id": `${siteUrl}/#organisation`,
   name: company.name,
   url: siteUrl,
   // Logo carré : format attendu par Google pour l'afficher dans les résultats.
@@ -149,9 +139,13 @@ const organizationJsonLd = {
     streetAddress: addressLine1,
     postalCode,
     addressLocality: cityParts.join(" "),
+    addressRegion: "Hauts-de-France",
     addressCountry: "FR",
   },
-  areaServed: company.serviceArea,
+  areaServed: ["Nord", "Pas-de-Calais", "Aisne", "Somme", "Oise"].map((name) => ({
+    "@type": "AdministrativeArea",
+    name,
+  })),
   ...(legal.legalName ? { legalName: legal.legalName } : {}),
   ...(legal.siret ? { taxID: legal.siret } : {}),
   ...(legal.vat ? { vatID: legal.vat } : {}),

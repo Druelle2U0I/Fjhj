@@ -8,7 +8,8 @@ import SectorFaq from "@/components/SectorFaq";
 import TipPopover from "@/components/TipPopover";
 import TrainingCard from "@/components/TrainingCard";
 import Visual from "@/components/Visual";
-import { pages, services } from "@/lib/data";
+import { company, pages, services, telHref } from "@/lib/data";
+import { breadcrumbJsonLd, faqJsonLd, jsonLdScript, visibleFaq } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateStaticParams() {
@@ -38,28 +39,18 @@ export default async function SecteurPage(
   if (!service) notFound();
 
   const count = service.trainings.length;
-  const faq = (service.faq ?? []).filter((item) => item.question.trim() && item.answer.trim());
-  const faqJsonLd =
-    faq.length > 0
-      ? {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faq.map((item) => ({
-            "@type": "Question",
-            name: item.question,
-            acceptedAnswer: { "@type": "Answer", text: item.answer },
-          })),
-        }
-      : null;
+  const faq = visibleFaq(service.faq);
+  const jsonLd = jsonLdScript([
+    faqJsonLd(faq),
+    breadcrumbJsonLd([
+      { name: "Formations", path: "/formations" },
+      { name: service.title, path: `/formations/${service.slug}` },
+    ]),
+  ]);
 
   return (
     <PageThemeScope overrides={pages.sector.theme}>
-      {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       {/* Hero : même en-tête que l'accueil, photo plein cadre voilée
           (cadrage réglable dans l'admin). Remonte sous
           l'en-tête (sticky, semi-transparent) pour que la photo continue
@@ -68,7 +59,7 @@ export default async function SecteurPage(
         <div className="hero-photo-fade absolute inset-0">
           <Visual
             src={service.heroImage || service.image}
-            alt={service.imageAlt || service.title}
+            alt={(service.heroImage && service.heroImageAlt) || service.imageAlt || service.title}
             sizes="100vw"
             priority
             objectPosition={service.heroImage ? service.heroImagePosition || "center" : service.heroImagePosition || service.imagePosition || "center"}
@@ -109,6 +100,15 @@ export default async function SecteurPage(
               >
                 {pages.sector.quoteMainButton}
               </Link>
+              <a
+                href={telHref(company.phone)}
+                className="inline-flex items-center gap-2 text-sm font-semibold transition-colors hover:text-surface-accent"
+              >
+                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+                </svg>
+                {company.phone}
+              </a>
               <Link
                 href="/formations"
                 className="text-sm font-semibold underline underline-offset-4 transition-colors hover:text-surface-accent"
@@ -155,6 +155,7 @@ export default async function SecteurPage(
                   title={training.title}
                   intro={training.intro}
                   duration={training.duration}
+                  audience={training.audienceShort}
                   tag={training.category}
                   image={training.image}
                   imageAlt={training.imageAlt}
@@ -169,6 +170,35 @@ export default async function SecteurPage(
 
         </div>
       </section>
+
+      {/* Zone d'intervention (H2 + paragraphe) et financement : deux
+          colonnes sous le catalogue. */}
+      {(service.localSeo?.title || (service.opco && pages.sector.fundingText)) && (
+        <section className="px-6 pb-14 sm:pb-16">
+          <Reveal className="mx-auto grid max-w-6xl gap-10 border-t border-border pt-10 sm:pt-12 lg:grid-cols-2 lg:gap-16">
+            {service.localSeo?.title && (
+              <div>
+                <h2 className="font-semibold tracking-tight text-xl sm:text-2xl">{service.localSeo.title}</h2>
+                <p className="mt-4 whitespace-pre-line text-muted">{service.localSeo.text}</p>
+              </div>
+            )}
+            {service.opco && pages.sector.fundingText && (
+              <div>
+                <h2 className="font-semibold tracking-tight text-xl sm:text-2xl">
+                  {pages.sector.fundingTitle || "Financement"}
+                </h2>
+                <p className="mt-4 whitespace-pre-line text-muted">{pages.sector.fundingText}</p>
+                <Link
+                  href="/financement"
+                  className="mt-4 inline-block text-sm font-semibold underline underline-offset-4 transition-colors hover:text-accent"
+                >
+                  {pages.sector.fundingLink || "Tout savoir sur le financement"}
+                </Link>
+              </div>
+            )}
+          </Reveal>
+        </section>
+      )}
 
       {/* Pour aller plus loin : courts articles toujours visibles (pas une
           FAQ à dérouler), qui répondent à une question que se posent les

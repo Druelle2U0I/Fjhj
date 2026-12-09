@@ -8,8 +8,7 @@ export type TrainingInfoRow = { icon: string; title: string; text: string };
 // pictogrammes légers ; le texte de l'onglet choisi s'affiche dessous.
 export default function TrainingInfoTabs({ rows }: { rows: TrainingInfoRow[] }) {
   const [active, setActive] = useState(0);
-  const current = rows[active];
-  if (!current) return null;
+  if (rows.length === 0) return null;
 
   return (
     <div>
@@ -27,7 +26,7 @@ export default function TrainingInfoTabs({ rows }: { rows: TrainingInfoRow[] }) 
               role="tab"
               id={`info-tab-${row.icon}`}
               aria-selected={selected}
-              aria-controls="info-panel"
+              aria-controls={`info-panel-${row.icon}`}
               onClick={() => setActive(i)}
               className={`group flex w-[6.5rem] flex-col items-center text-center transition-opacity sm:w-32 ${
                 selected ? "opacity-100" : "opacity-60 hover:opacity-100"
@@ -46,14 +45,20 @@ export default function TrainingInfoTabs({ rows }: { rows: TrainingInfoRow[] }) 
         })}
       </div>
 
-      <div
-        id="info-panel"
-        role="tabpanel"
-        aria-labelledby={`info-tab-${current.icon}`}
-        className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-muted"
-      >
-        {current.text}
-      </div>
+      {/* Tous les textes sont dans la page (lus par Google et sans
+          JavaScript) ; seul celui de l'onglet choisi est affiché. */}
+      {rows.map((row, i) => (
+        <div
+          key={row.icon}
+          id={`info-panel-${row.icon}`}
+          role="tabpanel"
+          aria-labelledby={`info-tab-${row.icon}`}
+          hidden={i !== active}
+          className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-muted"
+        >
+          {row.text}
+        </div>
+      ))}
     </div>
   );
 }
